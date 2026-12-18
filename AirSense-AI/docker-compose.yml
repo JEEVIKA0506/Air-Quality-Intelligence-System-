@@ -1,0 +1,52 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: airsense-postgres
+    environment:
+      POSTGRES_USER: airsense
+      POSTGRES_PASSWORD: airsense_dev_password
+      POSTGRES_DB: airsense
+    ports:
+      - "5432:5432"
+    volumes:
+      - airsense_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airsense -d airsense"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: airsense-backend
+    environment:
+      APP_ENV: development
+      SIMULATION_MODE: "true"
+      DATA_PROVIDER: synthetic
+      DATABASE_URL: postgresql+psycopg2://airsense:airsense_dev_password@postgres:5432/airsense
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/datasets:/app/datasets
+      - ./backend/artifacts:/app/artifacts
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: airsense-frontend
+    environment:
+      VITE_API_PROXY: http://backend:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  airsense_pgdata:

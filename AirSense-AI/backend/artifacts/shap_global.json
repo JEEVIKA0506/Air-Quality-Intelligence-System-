@@ -1,0 +1,1853 @@
+{
+  "sample_size": 350,
+  "global_importance": {
+    "xgboost_pm25_1h": [
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 28.8502
+      },
+      {
+        "feature": "pm25_lag_1",
+        "label": "PM25 LAG 1",
+        "mean_abs_shap": 1.7953
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 1.7858
+      },
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 1.768
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 1.5537
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 1.1295
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 0.8194
+      },
+      {
+        "feature": "pm25_roc_1h",
+        "label": "PM25 ROC 1H",
+        "mean_abs_shap": 0.4175
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 0.4025
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.2884
+      },
+      {
+        "feature": "pm25_lag_6",
+        "label": "PM25 LAG 6",
+        "mean_abs_shap": 0.2446
+      },
+      {
+        "feature": "temperature_roll_mean_6h",
+        "label": "TEMPERATURE ROLL MEAN 6H",
+        "mean_abs_shap": 0.2385
+      },
+      {
+        "feature": "cur_wind_speed",
+        "label": "Wind Speed (km/h)",
+        "mean_abs_shap": 0.225
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.2035
+      },
+      {
+        "feature": "o3_lag_3",
+        "label": "O3 LAG 3",
+        "mean_abs_shap": 0.1635
+      }
+    ],
+    "xgboost_pm25_6h": [
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 11.4537
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 9.9818
+      },
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 6.4255
+      },
+      {
+        "feature": "pm25_roll_mean_6h",
+        "label": "PM25 ROLL MEAN 6H",
+        "mean_abs_shap": 4.5318
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 3.293
+      },
+      {
+        "feature": "pm10_lag_6",
+        "label": "PM10 LAG 6",
+        "mean_abs_shap": 1.766
+      },
+      {
+        "feature": "o3_lag_24",
+        "label": "O3 LAG 24",
+        "mean_abs_shap": 1.3804
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 1.1913
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 1.191
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.9963
+      },
+      {
+        "feature": "o3_lag_1",
+        "label": "O3 LAG 1",
+        "mean_abs_shap": 0.991
+      },
+      {
+        "feature": "no2_lag_6",
+        "label": "NO2 LAG 6",
+        "mean_abs_shap": 0.8401
+      },
+      {
+        "feature": "wind_speed_lag_6",
+        "label": "WIND SPEED LAG 6",
+        "mean_abs_shap": 0.8189
+      },
+      {
+        "feature": "pm25_lag_6",
+        "label": "PM25 LAG 6",
+        "mean_abs_shap": 0.7267
+      },
+      {
+        "feature": "pm10_roll_mean_6h",
+        "label": "PM10 ROLL MEAN 6H",
+        "mean_abs_shap": 0.6564
+      }
+    ],
+    "xgboost_pm25_12h": [
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 10.6375
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 10.0416
+      },
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 5.9
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 3.2956
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 2.3879
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 2.3182
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 2.0826
+      },
+      {
+        "feature": "pm10_lag_12",
+        "label": "PM10 LAG 12",
+        "mean_abs_shap": 1.5165
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.4606
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 1.3195
+      },
+      {
+        "feature": "pm25_lag_24",
+        "label": "PM25 LAG 24",
+        "mean_abs_shap": 1.2394
+      },
+      {
+        "feature": "temperature_lag_6",
+        "label": "TEMPERATURE LAG 6",
+        "mean_abs_shap": 0.8747
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 0.8743
+      },
+      {
+        "feature": "so2_roll_mean_24h",
+        "label": "SO2 ROLL MEAN 24H",
+        "mean_abs_shap": 0.6234
+      },
+      {
+        "feature": "o3_lag_12",
+        "label": "O3 LAG 12",
+        "mean_abs_shap": 0.6164
+      }
+    ],
+    "xgboost_pm25_24h": [
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 11.5742
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 9.6031
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 4.6011
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 4.0836
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 2.5926
+      },
+      {
+        "feature": "pm25_lag_24",
+        "label": "PM25 LAG 24",
+        "mean_abs_shap": 2.1318
+      },
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 2.0446
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 1.9671
+      },
+      {
+        "feature": "pm10_lag_12",
+        "label": "PM10 LAG 12",
+        "mean_abs_shap": 1.9056
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 1.5936
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.0553
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 1.0395
+      },
+      {
+        "feature": "pm25_lag_12",
+        "label": "PM25 LAG 12",
+        "mean_abs_shap": 0.7181
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.5958
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 0.5216
+      }
+    ],
+    "xgboost_pm10_1h": [
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 51.1671
+      },
+      {
+        "feature": "pm10_lag_1",
+        "label": "PM10 LAG 1",
+        "mean_abs_shap": 6.6158
+      },
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 5.1164
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 2.9591
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 2.5261
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 2.0517
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.6374
+      },
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 0.9681
+      },
+      {
+        "feature": "pm10_roc_1h",
+        "label": "PM10 ROC 1H",
+        "mean_abs_shap": 0.7567
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.575
+      },
+      {
+        "feature": "pm10_roc_3h",
+        "label": "PM10 ROC 3H",
+        "mean_abs_shap": 0.5555
+      },
+      {
+        "feature": "cur_wind_speed",
+        "label": "Wind Speed (km/h)",
+        "mean_abs_shap": 0.4018
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.3935
+      },
+      {
+        "feature": "pm10_lag_6",
+        "label": "PM10 LAG 6",
+        "mean_abs_shap": 0.3444
+      },
+      {
+        "feature": "o3_lag_3",
+        "label": "O3 LAG 3",
+        "mean_abs_shap": 0.3158
+      }
+    ],
+    "xgboost_pm10_6h": [
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 24.4309
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 15.0252
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 12.5443
+      },
+      {
+        "feature": "pm10_roll_mean_6h",
+        "label": "PM10 ROLL MEAN 6H",
+        "mean_abs_shap": 8.171
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 6.3996
+      },
+      {
+        "feature": "pm10_lag_6",
+        "label": "PM10 LAG 6",
+        "mean_abs_shap": 4.458
+      },
+      {
+        "feature": "o3_lag_24",
+        "label": "O3 LAG 24",
+        "mean_abs_shap": 2.8811
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 2.8747
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 2.559
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 2.3562
+      },
+      {
+        "feature": "no2_lag_6",
+        "label": "NO2 LAG 6",
+        "mean_abs_shap": 2.1444
+      },
+      {
+        "feature": "wind_speed_lag_6",
+        "label": "WIND SPEED LAG 6",
+        "mean_abs_shap": 1.6833
+      },
+      {
+        "feature": "pm25_lag_6",
+        "label": "PM25 LAG 6",
+        "mean_abs_shap": 1.6206
+      },
+      {
+        "feature": "o3_lag_1",
+        "label": "O3 LAG 1",
+        "mean_abs_shap": 1.3938
+      },
+      {
+        "feature": "o3_roll_mean_24h",
+        "label": "O3 ROLL MEAN 24H",
+        "mean_abs_shap": 1.3315
+      }
+    ],
+    "xgboost_pm10_12h": [
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 24.9982
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 14.6678
+      },
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 12.0101
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 4.6358
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 3.2583
+      },
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 3.1904
+      },
+      {
+        "feature": "pm10_lag_12",
+        "label": "PM10 LAG 12",
+        "mean_abs_shap": 3.1614
+      },
+      {
+        "feature": "pm25_lag_24",
+        "label": "PM25 LAG 24",
+        "mean_abs_shap": 2.4296
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 2.3845
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 2.3476
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 1.9705
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.8694
+      },
+      {
+        "feature": "pm10_lag_1",
+        "label": "PM10 LAG 1",
+        "mean_abs_shap": 1.4565
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 1.0483
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.0363
+      }
+    ],
+    "xgboost_pm10_24h": [
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 22.1766
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 16.481
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 8.8517
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 7.2068
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 7.0362
+      },
+      {
+        "feature": "pm25_lag_24",
+        "label": "PM25 LAG 24",
+        "mean_abs_shap": 3.7894
+      },
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 3.055
+      },
+      {
+        "feature": "pm10_lag_12",
+        "label": "PM10 LAG 12",
+        "mean_abs_shap": 2.4431
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 2.2556
+      },
+      {
+        "feature": "pm25_lag_12",
+        "label": "PM25 LAG 12",
+        "mean_abs_shap": 2.0576
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 1.9278
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.7893
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 1.6247
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 1.3266
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.1248
+      }
+    ],
+    "xgboost_no2_1h": [
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 11.5381
+      },
+      {
+        "feature": "no2_lag_1",
+        "label": "NO2 LAG 1",
+        "mean_abs_shap": 2.4862
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 1.385
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 1.1777
+      },
+      {
+        "feature": "no2_roll_mean_24h",
+        "label": "NO2 ROLL MEAN 24H",
+        "mean_abs_shap": 0.9248
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 0.7221
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.4705
+      },
+      {
+        "feature": "no2_roc_1h",
+        "label": "NO2 ROC 1H",
+        "mean_abs_shap": 0.448
+      },
+      {
+        "feature": "cur_co",
+        "label": "Current CO",
+        "mean_abs_shap": 0.3945
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 0.3754
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 0.3543
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.337
+      },
+      {
+        "feature": "no2_roc_3h",
+        "label": "NO2 ROC 3H",
+        "mean_abs_shap": 0.2261
+      },
+      {
+        "feature": "cur_pm25",
+        "label": "Current PM2.5",
+        "mean_abs_shap": 0.146
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.1095
+      }
+    ],
+    "xgboost_no2_6h": [
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 3.8191
+      },
+      {
+        "feature": "no2_lag_6",
+        "label": "NO2 LAG 6",
+        "mean_abs_shap": 3.5814
+      },
+      {
+        "feature": "no2_roll_mean_24h",
+        "label": "NO2 ROLL MEAN 24H",
+        "mean_abs_shap": 3.0808
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 2.2034
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 1.9285
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.4894
+      },
+      {
+        "feature": "pm10_lag_6",
+        "label": "PM10 LAG 6",
+        "mean_abs_shap": 1.3326
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 1.1623
+      },
+      {
+        "feature": "co_lag_6",
+        "label": "CO LAG 6",
+        "mean_abs_shap": 1.0824
+      },
+      {
+        "feature": "no2_roll_mean_6h",
+        "label": "NO2 ROLL MEAN 6H",
+        "mean_abs_shap": 0.9091
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.8913
+      },
+      {
+        "feature": "o3_lag_24",
+        "label": "O3 LAG 24",
+        "mean_abs_shap": 0.6873
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 0.5366
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.5203
+      },
+      {
+        "feature": "cur_o3",
+        "label": "Current O3",
+        "mean_abs_shap": 0.4053
+      }
+    ],
+    "xgboost_no2_12h": [
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 4.7828
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 3.1599
+      },
+      {
+        "feature": "no2_lag_12",
+        "label": "NO2 LAG 12",
+        "mean_abs_shap": 2.1159
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.7583
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.7183
+      },
+      {
+        "feature": "no2_lag_1",
+        "label": "NO2 LAG 1",
+        "mean_abs_shap": 1.2731
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 1.2141
+      },
+      {
+        "feature": "co_lag_12",
+        "label": "CO LAG 12",
+        "mean_abs_shap": 1.1886
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 1.1781
+      },
+      {
+        "feature": "cur_co",
+        "label": "Current CO",
+        "mean_abs_shap": 1.1695
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 1.1032
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 1.0244
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.9688
+      },
+      {
+        "feature": "no2_lag_24",
+        "label": "NO2 LAG 24",
+        "mean_abs_shap": 0.9415
+      },
+      {
+        "feature": "o3_lag_1",
+        "label": "O3 LAG 1",
+        "mean_abs_shap": 0.4771
+      }
+    ],
+    "xgboost_no2_24h": [
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 5.7437
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 4.3216
+      },
+      {
+        "feature": "cur_co",
+        "label": "Current CO",
+        "mean_abs_shap": 2.6121
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 2.1893
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 2.0171
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 1.2555
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 1.2555
+      },
+      {
+        "feature": "no2_lag_12",
+        "label": "NO2 LAG 12",
+        "mean_abs_shap": 1.1312
+      },
+      {
+        "feature": "no2_lag_24",
+        "label": "NO2 LAG 24",
+        "mean_abs_shap": 1.0205
+      },
+      {
+        "feature": "pm10_lag_12",
+        "label": "PM10 LAG 12",
+        "mean_abs_shap": 0.941
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.9224
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 0.6697
+      },
+      {
+        "feature": "co_lag_24",
+        "label": "CO LAG 24",
+        "mean_abs_shap": 0.6571
+      },
+      {
+        "feature": "pm25_lag_24",
+        "label": "PM25 LAG 24",
+        "mean_abs_shap": 0.5251
+      },
+      {
+        "feature": "co_lag_12",
+        "label": "CO LAG 12",
+        "mean_abs_shap": 0.5244
+      }
+    ],
+    "xgboost_so2_1h": [
+      {
+        "feature": "cur_so2",
+        "label": "Current SO2",
+        "mean_abs_shap": 5.1915
+      },
+      {
+        "feature": "so2_roll_mean_6h",
+        "label": "SO2 ROLL MEAN 6H",
+        "mean_abs_shap": 0.6102
+      },
+      {
+        "feature": "so2_lag_1",
+        "label": "SO2 LAG 1",
+        "mean_abs_shap": 0.3478
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 0.3214
+      },
+      {
+        "feature": "so2_lag_3",
+        "label": "SO2 LAG 3",
+        "mean_abs_shap": 0.3019
+      },
+      {
+        "feature": "so2_roc_3h",
+        "label": "SO2 ROC 3H",
+        "mean_abs_shap": 0.2737
+      },
+      {
+        "feature": "so2_roll_mean_24h",
+        "label": "SO2 ROLL MEAN 24H",
+        "mean_abs_shap": 0.1884
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 0.1132
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.0393
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 0.038
+      },
+      {
+        "feature": "so2_lag_24",
+        "label": "SO2 LAG 24",
+        "mean_abs_shap": 0.037
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.0353
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.0342
+      },
+      {
+        "feature": "so2_lag_6",
+        "label": "SO2 LAG 6",
+        "mean_abs_shap": 0.03
+      },
+      {
+        "feature": "so2_roc_1h",
+        "label": "SO2 ROC 1H",
+        "mean_abs_shap": 0.0279
+      }
+    ],
+    "xgboost_so2_6h": [
+      {
+        "feature": "cur_so2",
+        "label": "Current SO2",
+        "mean_abs_shap": 2.9583
+      },
+      {
+        "feature": "so2_roll_mean_24h",
+        "label": "SO2 ROLL MEAN 24H",
+        "mean_abs_shap": 1.2954
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.0965
+      },
+      {
+        "feature": "so2_roll_mean_6h",
+        "label": "SO2 ROLL MEAN 6H",
+        "mean_abs_shap": 0.6569
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 0.3421
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.2671
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 0.2506
+      },
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 0.2345
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.1825
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.161
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.1009
+      },
+      {
+        "feature": "so2_lag_1",
+        "label": "SO2 LAG 1",
+        "mean_abs_shap": 0.066
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 0.0642
+      },
+      {
+        "feature": "no2_roll_mean_24h",
+        "label": "NO2 ROLL MEAN 24H",
+        "mean_abs_shap": 0.0529
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 0.0494
+      }
+    ],
+    "xgboost_so2_12h": [
+      {
+        "feature": "so2_roll_mean_24h",
+        "label": "SO2 ROLL MEAN 24H",
+        "mean_abs_shap": 2.7931
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.4061
+      },
+      {
+        "feature": "cur_so2",
+        "label": "Current SO2",
+        "mean_abs_shap": 0.8449
+      },
+      {
+        "feature": "so2_roll_mean_6h",
+        "label": "SO2 ROLL MEAN 6H",
+        "mean_abs_shap": 0.4574
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 0.4459
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.4016
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 0.3684
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.341
+      },
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 0.3137
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.2101
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 0.0932
+      },
+      {
+        "feature": "pm10_roll_std_24h",
+        "label": "PM10 ROLL STD 24H",
+        "mean_abs_shap": 0.0919
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.0712
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 0.071
+      },
+      {
+        "feature": "no2_roll_mean_24h",
+        "label": "NO2 ROLL MEAN 24H",
+        "mean_abs_shap": 0.0597
+      }
+    ],
+    "xgboost_so2_24h": [
+      {
+        "feature": "so2_roll_mean_24h",
+        "label": "SO2 ROLL MEAN 24H",
+        "mean_abs_shap": 3.262
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.4816
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.5155
+      },
+      {
+        "feature": "pm10_roll_mean_24h",
+        "label": "PM10 ROLL MEAN 24H",
+        "mean_abs_shap": 0.461
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.4243
+      },
+      {
+        "feature": "so2_roll_mean_6h",
+        "label": "SO2 ROLL MEAN 6H",
+        "mean_abs_shap": 0.4173
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 0.401
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 0.3392
+      },
+      {
+        "feature": "so2_lag_24",
+        "label": "SO2 LAG 24",
+        "mean_abs_shap": 0.2901
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.1763
+      },
+      {
+        "feature": "pm10_lag_24",
+        "label": "PM10 LAG 24",
+        "mean_abs_shap": 0.0888
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 0.0683
+      },
+      {
+        "feature": "cur_so2",
+        "label": "Current SO2",
+        "mean_abs_shap": 0.0671
+      },
+      {
+        "feature": "pm25_roll_std_24h",
+        "label": "PM25 ROLL STD 24H",
+        "mean_abs_shap": 0.0604
+      },
+      {
+        "feature": "pm10_roll_mean_6h",
+        "label": "PM10 ROLL MEAN 6H",
+        "mean_abs_shap": 0.0598
+      }
+    ],
+    "xgboost_co_1h": [
+      {
+        "feature": "cur_co",
+        "label": "Current CO",
+        "mean_abs_shap": 0.2458
+      },
+      {
+        "feature": "co_lag_1",
+        "label": "CO LAG 1",
+        "mean_abs_shap": 0.0634
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 0.0257
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 0.0252
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.0212
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 0.0166
+      },
+      {
+        "feature": "co_roc_1h",
+        "label": "CO ROC 1H",
+        "mean_abs_shap": 0.0113
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 0.0087
+      },
+      {
+        "feature": "no2_roll_mean_24h",
+        "label": "NO2 ROLL MEAN 24H",
+        "mean_abs_shap": 0.0078
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 0.0078
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.0073
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.0059
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.0048
+      },
+      {
+        "feature": "co_roc_3h",
+        "label": "CO ROC 3H",
+        "mean_abs_shap": 0.0046
+      },
+      {
+        "feature": "cur_pm10",
+        "label": "Current PM10",
+        "mean_abs_shap": 0.0026
+      }
+    ],
+    "xgboost_co_6h": [
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 0.0788
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.0743
+      },
+      {
+        "feature": "no2_lag_6",
+        "label": "NO2 LAG 6",
+        "mean_abs_shap": 0.0584
+      },
+      {
+        "feature": "cur_co",
+        "label": "Current CO",
+        "mean_abs_shap": 0.0522
+      },
+      {
+        "feature": "co_lag_6",
+        "label": "CO LAG 6",
+        "mean_abs_shap": 0.0428
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.0375
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 0.0361
+      },
+      {
+        "feature": "co_roll_mean_6h",
+        "label": "CO ROLL MEAN 6H",
+        "mean_abs_shap": 0.0345
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.034
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.023
+      },
+      {
+        "feature": "o3_lag_24",
+        "label": "O3 LAG 24",
+        "mean_abs_shap": 0.0147
+      },
+      {
+        "feature": "cur_o3",
+        "label": "Current O3",
+        "mean_abs_shap": 0.0142
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 0.0121
+      },
+      {
+        "feature": "no2_roll_mean_24h",
+        "label": "NO2 ROLL MEAN 24H",
+        "mean_abs_shap": 0.0111
+      },
+      {
+        "feature": "o3_lag_12",
+        "label": "O3 LAG 12",
+        "mean_abs_shap": 0.0082
+      }
+    ],
+    "xgboost_co_12h": [
+      {
+        "feature": "cur_co",
+        "label": "Current CO",
+        "mean_abs_shap": 0.0966
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 0.0652
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.0503
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.0481
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 0.0433
+      },
+      {
+        "feature": "no2_lag_12",
+        "label": "NO2 LAG 12",
+        "mean_abs_shap": 0.0316
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 0.0303
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 0.0288
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.027
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.0268
+      },
+      {
+        "feature": "co_lag_12",
+        "label": "CO LAG 12",
+        "mean_abs_shap": 0.0241
+      },
+      {
+        "feature": "co_lag_24",
+        "label": "CO LAG 24",
+        "mean_abs_shap": 0.0147
+      },
+      {
+        "feature": "co_lag_1",
+        "label": "CO LAG 1",
+        "mean_abs_shap": 0.0141
+      },
+      {
+        "feature": "no2_lag_24",
+        "label": "NO2 LAG 24",
+        "mean_abs_shap": 0.0123
+      },
+      {
+        "feature": "o3_lag_1",
+        "label": "O3 LAG 1",
+        "mean_abs_shap": 0.0116
+      }
+    ],
+    "xgboost_co_24h": [
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.0999
+      },
+      {
+        "feature": "cur_no2",
+        "label": "Current NO2",
+        "mean_abs_shap": 0.0784
+      },
+      {
+        "feature": "cur_co",
+        "label": "Current CO",
+        "mean_abs_shap": 0.0731
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 0.0729
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.0641
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 0.0522
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.0262
+      },
+      {
+        "feature": "no2_lag_12",
+        "label": "NO2 LAG 12",
+        "mean_abs_shap": 0.0254
+      },
+      {
+        "feature": "no2_lag_24",
+        "label": "NO2 LAG 24",
+        "mean_abs_shap": 0.0209
+      },
+      {
+        "feature": "co_roll_mean_24h",
+        "label": "CO ROLL MEAN 24H",
+        "mean_abs_shap": 0.0201
+      },
+      {
+        "feature": "co_lag_12",
+        "label": "CO LAG 12",
+        "mean_abs_shap": 0.0177
+      },
+      {
+        "feature": "co_lag_24",
+        "label": "CO LAG 24",
+        "mean_abs_shap": 0.014
+      },
+      {
+        "feature": "pm25_roll_mean_24h",
+        "label": "PM25 ROLL MEAN 24H",
+        "mean_abs_shap": 0.008
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 0.0077
+      },
+      {
+        "feature": "pm10_lag_12",
+        "label": "PM10 LAG 12",
+        "mean_abs_shap": 0.0056
+      }
+    ],
+    "xgboost_o3_1h": [
+      {
+        "feature": "cur_o3",
+        "label": "Current O3",
+        "mean_abs_shap": 12.9387
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 3.1658
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.5086
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 0.7105
+      },
+      {
+        "feature": "o3_lag_1",
+        "label": "O3 LAG 1",
+        "mean_abs_shap": 0.6862
+      },
+      {
+        "feature": "o3_lag_24",
+        "label": "O3 LAG 24",
+        "mean_abs_shap": 0.4708
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 0.4421
+      },
+      {
+        "feature": "o3_roc_3h",
+        "label": "O3 ROC 3H",
+        "mean_abs_shap": 0.3443
+      },
+      {
+        "feature": "o3_roll_mean_24h",
+        "label": "O3 ROLL MEAN 24H",
+        "mean_abs_shap": 0.2746
+      },
+      {
+        "feature": "cur_temperature",
+        "label": "Temperature (\u00b0C)",
+        "mean_abs_shap": 0.2064
+      },
+      {
+        "feature": "o3_roll_mean_6h",
+        "label": "O3 ROLL MEAN 6H",
+        "mean_abs_shap": 0.1766
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.1267
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 0.1156
+      },
+      {
+        "feature": "o3_roc_1h",
+        "label": "O3 ROC 1H",
+        "mean_abs_shap": 0.0853
+      },
+      {
+        "feature": "month",
+        "label": "Month",
+        "mean_abs_shap": 0.081
+      }
+    ],
+    "xgboost_o3_6h": [
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 10.5275
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 5.1887
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 1.8048
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 1.6973
+      },
+      {
+        "feature": "cur_o3",
+        "label": "Current O3",
+        "mean_abs_shap": 1.6878
+      },
+      {
+        "feature": "o3_roll_mean_24h",
+        "label": "O3 ROLL MEAN 24H",
+        "mean_abs_shap": 0.8689
+      },
+      {
+        "feature": "month",
+        "label": "Month",
+        "mean_abs_shap": 0.6988
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.6921
+      },
+      {
+        "feature": "o3_roc_3h",
+        "label": "O3 ROC 3H",
+        "mean_abs_shap": 0.5836
+      },
+      {
+        "feature": "o3_roll_mean_6h",
+        "label": "O3 ROLL MEAN 6H",
+        "mean_abs_shap": 0.4542
+      },
+      {
+        "feature": "o3_lag_6",
+        "label": "O3 LAG 6",
+        "mean_abs_shap": 0.4234
+      },
+      {
+        "feature": "temperature_roll_mean_6h",
+        "label": "TEMPERATURE ROLL MEAN 6H",
+        "mean_abs_shap": 0.2792
+      },
+      {
+        "feature": "cur_temperature",
+        "label": "Temperature (\u00b0C)",
+        "mean_abs_shap": 0.276
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 0.2664
+      },
+      {
+        "feature": "temperature_lag_6",
+        "label": "TEMPERATURE LAG 6",
+        "mean_abs_shap": 0.2467
+      }
+    ],
+    "xgboost_o3_12h": [
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 9.1351
+      },
+      {
+        "feature": "o3_lag_12",
+        "label": "O3 LAG 12",
+        "mean_abs_shap": 4.6578
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 3.0156
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 2.5429
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 1.2898
+      },
+      {
+        "feature": "month",
+        "label": "Month",
+        "mean_abs_shap": 1.095
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.7625
+      },
+      {
+        "feature": "temperature_lag_6",
+        "label": "TEMPERATURE LAG 6",
+        "mean_abs_shap": 0.6179
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 0.4831
+      },
+      {
+        "feature": "cur_o3",
+        "label": "Current O3",
+        "mean_abs_shap": 0.4085
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.4048
+      },
+      {
+        "feature": "city_idx",
+        "label": "City Profile",
+        "mean_abs_shap": 0.388
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 0.2773
+      },
+      {
+        "feature": "cur_temperature",
+        "label": "Temperature (\u00b0C)",
+        "mean_abs_shap": 0.2571
+      },
+      {
+        "feature": "o3_lag_24",
+        "label": "O3 LAG 24",
+        "mean_abs_shap": 0.2454
+      }
+    ],
+    "xgboost_o3_24h": [
+      {
+        "feature": "cur_o3",
+        "label": "Current O3",
+        "mean_abs_shap": 6.1416
+      },
+      {
+        "feature": "o3_lag_24",
+        "label": "O3 LAG 24",
+        "mean_abs_shap": 3.9327
+      },
+      {
+        "feature": "hour_cos",
+        "label": "Diurnal Cycle (cos)",
+        "mean_abs_shap": 3.2546
+      },
+      {
+        "feature": "zone_idx",
+        "label": "Station Zone Type",
+        "mean_abs_shap": 2.0058
+      },
+      {
+        "feature": "hour_of_day",
+        "label": "Hour of Day",
+        "mean_abs_shap": 1.9108
+      },
+      {
+        "feature": "cur_temperature",
+        "label": "Temperature (\u00b0C)",
+        "mean_abs_shap": 1.2177
+      },
+      {
+        "feature": "o3_lag_1",
+        "label": "O3 LAG 1",
+        "mean_abs_shap": 1.0203
+      },
+      {
+        "feature": "hour_sin",
+        "label": "Diurnal Cycle (sin)",
+        "mean_abs_shap": 0.8633
+      },
+      {
+        "feature": "day_of_week",
+        "label": "Day of Week",
+        "mean_abs_shap": 0.653
+      },
+      {
+        "feature": "station_idx",
+        "label": "Station ID",
+        "mean_abs_shap": 0.6195
+      },
+      {
+        "feature": "month",
+        "label": "Month",
+        "mean_abs_shap": 0.3518
+      },
+      {
+        "feature": "temperature_lag_1",
+        "label": "TEMPERATURE LAG 1",
+        "mean_abs_shap": 0.3052
+      },
+      {
+        "feature": "season_idx",
+        "label": "Season",
+        "mean_abs_shap": 0.2816
+      },
+      {
+        "feature": "cur_pressure",
+        "label": "Pressure (hPa)",
+        "mean_abs_shap": 0.2748
+      },
+      {
+        "feature": "o3_lag_12",
+        "label": "O3 LAG 12",
+        "mean_abs_shap": 0.2595
+      }
+    ]
+  }
+}

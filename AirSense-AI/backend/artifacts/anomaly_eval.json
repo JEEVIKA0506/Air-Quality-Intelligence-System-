@@ -1,0 +1,10 @@
+{
+  "evaluated": true,
+  "total_ground_truth_events": 50,
+  "detected_ground_truth_events": 44,
+  "event_recall": 0.88,
+  "detection_row_precision": 0.0669,
+  "total_flagged_hours": 3484,
+  "sensor_fault_classification_accuracy": 0.8947,
+  "environmental_event_classification_accuracy": 0.7742
+}

@@ -1,0 +1,5604 @@
+{
+  "train_cutoff": "2026-08-19T20:00:00",
+  "val_cutoff": "2026-10-15T02:00:00",
+  "preprocessing_stats": {
+    "duplicates_removed": 0,
+    "out_of_bounds_flagged": 20,
+    "missing_cells": 170,
+    "gaps_filled": 0
+  },
+  "feature_count": 94,
+  "metrics": [
+    {
+      "pollutant": "pm25",
+      "horizon": 1,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94450,
+      "n_test": 20222,
+      "mae": 9.0859,
+      "rmse": 15.7154,
+      "r2": 0.9282
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 1,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94450,
+      "n_test": 20222,
+      "mae": 8.0917,
+      "rmse": 14.177,
+      "r2": 0.9416
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 1,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94450,
+      "n_test": 20222,
+      "mae": 8.08,
+      "rmse": 14.2631,
+      "r2": 0.9409
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 6,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 20138,
+      "mae": 20.6823,
+      "rmse": 34.0705,
+      "r2": 0.6632
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 6,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 20138,
+      "mae": 14.3133,
+      "rmse": 24.9693,
+      "r2": 0.8191
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 6,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 20138,
+      "mae": 14.2869,
+      "rmse": 24.9929,
+      "r2": 0.8188
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 12,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 20052,
+      "mae": 19.1665,
+      "rmse": 33.1838,
+      "r2": 0.6807
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 12,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 20052,
+      "mae": 15.7781,
+      "rmse": 26.9047,
+      "r2": 0.7901
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 12,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 20052,
+      "mae": 15.9644,
+      "rmse": 27.4117,
+      "r2": 0.7822
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 24,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 19874,
+      "mae": 20.7264,
+      "rmse": 35.7303,
+      "r2": 0.63
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 24,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 19874,
+      "mae": 15.9572,
+      "rmse": 27.4876,
+      "r2": 0.781
+    },
+    {
+      "pollutant": "pm25",
+      "horizon": 24,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94426,
+      "n_test": 19874,
+      "mae": 16.1246,
+      "rmse": 28.2356,
+      "r2": 0.7689
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 1,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 16.5636,
+      "rmse": 27.1893,
+      "r2": 0.9377
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 1,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 14.3736,
+      "rmse": 23.6112,
+      "r2": 0.953
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 1,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 14.3819,
+      "rmse": 23.6878,
+      "r2": 0.9527
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 6,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 38.1984,
+      "rmse": 61.2564,
+      "r2": 0.6841
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 6,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 24.752,
+      "rmse": 40.7209,
+      "r2": 0.8604
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 6,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 24.7915,
+      "rmse": 41.0235,
+      "r2": 0.8583
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 12,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 33.7794,
+      "rmse": 55.8665,
+      "r2": 0.7369
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 12,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 26.861,
+      "rmse": 43.8575,
+      "r2": 0.8379
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 12,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 26.3757,
+      "rmse": 43.3972,
+      "r2": 0.8412
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 24,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 36.8557,
+      "rmse": 60.9285,
+      "r2": 0.6878
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 24,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 27.4847,
+      "rmse": 45.2484,
+      "r2": 0.8278
+    },
+    {
+      "pollutant": "pm10",
+      "horizon": 24,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 27.078,
+      "rmse": 44.9017,
+      "r2": 0.8304
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 1,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94453,
+      "n_test": 20223,
+      "mae": 6.0921,
+      "rmse": 8.4784,
+      "r2": 0.8628
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 1,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94453,
+      "n_test": 20223,
+      "mae": 4.7985,
+      "rmse": 6.6925,
+      "r2": 0.9145
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 1,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94453,
+      "n_test": 20223,
+      "mae": 4.8066,
+      "rmse": 6.708,
+      "r2": 0.9141
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 6,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 20144,
+      "mae": 15.4303,
+      "rmse": 20.7715,
+      "r2": 0.1761
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 6,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 20144,
+      "mae": 7.4806,
+      "rmse": 10.7249,
+      "r2": 0.7803
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 6,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 20144,
+      "mae": 7.4407,
+      "rmse": 10.6654,
+      "r2": 0.7828
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 12,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 20058,
+      "mae": 11.5162,
+      "rmse": 16.2615,
+      "r2": 0.4956
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 12,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 20058,
+      "mae": 7.8229,
+      "rmse": 11.183,
+      "r2": 0.7615
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 12,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 20058,
+      "mae": 7.8044,
+      "rmse": 11.1533,
+      "r2": 0.7627
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 24,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 19880,
+      "mae": 12.2861,
+      "rmse": 17.285,
+      "r2": 0.428
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 24,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 19880,
+      "mae": 7.8342,
+      "rmse": 11.2297,
+      "r2": 0.7586
+    },
+    {
+      "pollutant": "no2",
+      "horizon": 24,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94440,
+      "n_test": 19880,
+      "mae": 7.8415,
+      "rmse": 11.2881,
+      "r2": 0.7561
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 1,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 2.4235,
+      "rmse": 3.2914,
+      "r2": 0.8867
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 1,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 2.3122,
+      "rmse": 3.2128,
+      "r2": 0.8921
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 1,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 2.3105,
+      "rmse": 3.1927,
+      "r2": 0.8934
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 6,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 4.4306,
+      "rmse": 6.3504,
+      "r2": 0.5791
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 6,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 3.7289,
+      "rmse": 5.3255,
+      "r2": 0.704
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 6,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 3.7391,
+      "rmse": 5.3881,
+      "r2": 0.697
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 12,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 5.1188,
+      "rmse": 7.2962,
+      "r2": 0.445
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 12,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 3.9397,
+      "rmse": 5.6981,
+      "r2": 0.6615
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 12,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 3.9923,
+      "rmse": 5.8014,
+      "r2": 0.6491
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 24,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 5.4458,
+      "rmse": 7.82,
+      "r2": 0.3632
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 24,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 4.0023,
+      "rmse": 5.7964,
+      "r2": 0.6501
+    },
+    {
+      "pollutant": "so2",
+      "horizon": 24,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 4.0445,
+      "rmse": 5.8851,
+      "r2": 0.6394
+    },
+    {
+      "pollutant": "co",
+      "horizon": 1,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 0.1436,
+      "rmse": 0.1922,
+      "r2": 0.8465
+    },
+    {
+      "pollutant": "co",
+      "horizon": 1,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 0.1202,
+      "rmse": 0.1602,
+      "r2": 0.8934
+    },
+    {
+      "pollutant": "co",
+      "horizon": 1,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 0.1199,
+      "rmse": 0.16,
+      "r2": 0.8937
+    },
+    {
+      "pollutant": "co",
+      "horizon": 6,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 0.3328,
+      "rmse": 0.4394,
+      "r2": 0.1993
+    },
+    {
+      "pollutant": "co",
+      "horizon": 6,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 0.1899,
+      "rmse": 0.2581,
+      "r2": 0.7238
+    },
+    {
+      "pollutant": "co",
+      "horizon": 6,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 0.19,
+      "rmse": 0.2583,
+      "r2": 0.7232
+    },
+    {
+      "pollutant": "co",
+      "horizon": 12,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 0.2763,
+      "rmse": 0.3746,
+      "r2": 0.4175
+    },
+    {
+      "pollutant": "co",
+      "horizon": 12,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 0.2015,
+      "rmse": 0.2729,
+      "r2": 0.6907
+    },
+    {
+      "pollutant": "co",
+      "horizon": 12,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 0.2009,
+      "rmse": 0.2733,
+      "r2": 0.6899
+    },
+    {
+      "pollutant": "co",
+      "horizon": 24,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 0.2909,
+      "rmse": 0.3943,
+      "r2": 0.3554
+    },
+    {
+      "pollutant": "co",
+      "horizon": 24,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 0.2033,
+      "rmse": 0.2762,
+      "r2": 0.6837
+    },
+    {
+      "pollutant": "co",
+      "horizon": 24,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 0.2044,
+      "rmse": 0.2782,
+      "r2": 0.6791
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 1,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 5.5554,
+      "rmse": 7.3455,
+      "r2": 0.8411
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 1,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 3.7318,
+      "rmse": 4.9295,
+      "r2": 0.9285
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 1,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94461,
+      "n_test": 20223,
+      "mae": 3.7237,
+      "rmse": 4.9341,
+      "r2": 0.9283
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 6,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 20.7309,
+      "rmse": 26.1941,
+      "r2": -1.0158
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 6,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 5.5731,
+      "rmse": 7.5112,
+      "r2": 0.8342
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 6,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20144,
+      "mae": 5.5386,
+      "rmse": 7.5053,
+      "r2": 0.8345
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 12,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 26.972,
+      "rmse": 32.1853,
+      "r2": -2.0676
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 12,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 5.9724,
+      "rmse": 7.9929,
+      "r2": 0.8108
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 12,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 20058,
+      "mae": 5.7815,
+      "rmse": 7.8658,
+      "r2": 0.8168
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 24,
+      "model": "persistence",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 7.8739,
+      "rmse": 10.7363,
+      "r2": 0.6587
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 24,
+      "model": "xgboost",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 5.9021,
+      "rmse": 7.9336,
+      "r2": 0.8137
+    },
+    {
+      "pollutant": "o3",
+      "horizon": 24,
+      "model": "lightgbm",
+      "split": "test",
+      "n_train": 94448,
+      "n_test": 19880,
+      "mae": 5.8631,
+      "rmse": 7.9585,
+      "r2": 0.8125
+    }
+  ],
+  "residual_quantiles": {
+    "xgboost_pm25_1h": {
+      "q05": -12.2161,
+      "q95": 12.2105,
+      "std": 9.1366
+    },
+    "lightgbm_pm25_1h": {
+      "q05": -12.0746,
+      "q95": 12.4499,
+      "std": 9.1705
+    },
+    "xgboost_pm25_6h": {
+      "q05": -18.8355,
+      "q95": 23.9011,
+      "std": 16.1491
+    },
+    "lightgbm_pm25_6h": {
+      "q05": -18.7868,
+      "q95": 23.8026,
+      "std": 16.1819
+    },
+    "xgboost_pm25_12h": {
+      "q05": -24.555,
+      "q95": 23.5575,
+      "std": 17.6628
+    },
+    "lightgbm_pm25_12h": {
+      "q05": -24.2461,
+      "q95": 23.2324,
+      "std": 17.7758
+    },
+    "xgboost_pm25_24h": {
+      "q05": -23.2996,
+      "q95": 25.1632,
+      "std": 18.6917
+    },
+    "lightgbm_pm25_24h": {
+      "q05": -24.3286,
+      "q95": 25.3542,
+      "std": 19.2329
+    },
+    "xgboost_pm10_1h": {
+      "q05": -22.3761,
+      "q95": 22.9482,
+      "std": 16.7383
+    },
+    "lightgbm_pm10_1h": {
+      "q05": -21.8698,
+      "q95": 23.5704,
+      "std": 16.7048
+    },
+    "xgboost_pm10_6h": {
+      "q05": -34.5264,
+      "q95": 43.1843,
+      "std": 29.7629
+    },
+    "lightgbm_pm10_6h": {
+      "q05": -34.144,
+      "q95": 43.0213,
+      "std": 29.9356
+    },
+    "xgboost_pm10_12h": {
+      "q05": -41.4292,
+      "q95": 46.5224,
+      "std": 33.3192
+    },
+    "lightgbm_pm10_12h": {
+      "q05": -40.0355,
+      "q95": 45.8106,
+      "std": 33.6673
+    },
+    "xgboost_pm10_24h": {
+      "q05": -39.4126,
+      "q95": 47.7687,
+      "std": 34.9139
+    },
+    "lightgbm_pm10_24h": {
+      "q05": -40.9506,
+      "q95": 47.9794,
+      "std": 35.702
+    },
+    "xgboost_no2_1h": {
+      "q05": -9.0116,
+      "q95": 9.9263,
+      "std": 6.0145
+    },
+    "lightgbm_no2_1h": {
+      "q05": -9.0097,
+      "q95": 9.9312,
+      "std": 6.0245
+    },
+    "xgboost_no2_6h": {
+      "q05": -13.7062,
+      "q95": 15.9565,
+      "std": 9.434
+    },
+    "lightgbm_no2_6h": {
+      "q05": -13.8807,
+      "q95": 16.0387,
+      "std": 9.4445
+    },
+    "xgboost_no2_12h": {
+      "q05": -14.7384,
+      "q95": 16.5372,
+      "std": 9.8585
+    },
+    "lightgbm_no2_12h": {
+      "q05": -14.8465,
+      "q95": 16.2961,
+      "std": 9.8256
+    },
+    "xgboost_no2_24h": {
+      "q05": -14.9467,
+      "q95": 16.3251,
+      "std": 10.0086
+    },
+    "lightgbm_no2_24h": {
+      "q05": -15.0889,
+      "q95": 16.3609,
+      "std": 10.0527
+    },
+    "xgboost_so2_1h": {
+      "q05": -4.369,
+      "q95": 4.7644,
+      "std": 2.9332
+    },
+    "lightgbm_so2_1h": {
+      "q05": -4.3817,
+      "q95": 4.7729,
+      "std": 2.9152
+    },
+    "xgboost_so2_6h": {
+      "q05": -6.6696,
+      "q95": 7.8087,
+      "std": 4.8214
+    },
+    "lightgbm_so2_6h": {
+      "q05": -6.6055,
+      "q95": 7.9775,
+      "std": 4.8266
+    },
+    "xgboost_so2_12h": {
+      "q05": -6.9567,
+      "q95": 8.3212,
+      "std": 5.0857
+    },
+    "lightgbm_so2_12h": {
+      "q05": -6.9128,
+      "q95": 8.3973,
+      "std": 5.1137
+    },
+    "xgboost_so2_24h": {
+      "q05": -6.9897,
+      "q95": 8.3822,
+      "std": 5.1525
+    },
+    "lightgbm_so2_24h": {
+      "q05": -7.0814,
+      "q95": 8.3962,
+      "std": 5.2003
+    },
+    "xgboost_co_1h": {
+      "q05": -0.2373,
+      "q95": 0.2669,
+      "std": 0.158
+    },
+    "lightgbm_co_1h": {
+      "q05": -0.237,
+      "q95": 0.265,
+      "std": 0.1579
+    },
+    "xgboost_co_6h": {
+      "q05": -0.348,
+      "q95": 0.4439,
+      "std": 0.2501
+    },
+    "lightgbm_co_6h": {
+      "q05": -0.352,
+      "q95": 0.44,
+      "std": 0.2503
+    },
+    "xgboost_co_12h": {
+      "q05": -0.3726,
+      "q95": 0.4718,
+      "std": 0.2647
+    },
+    "lightgbm_co_12h": {
+      "q05": -0.3712,
+      "q95": 0.4655,
+      "std": 0.2647
+    },
+    "xgboost_co_24h": {
+      "q05": -0.3798,
+      "q95": 0.4606,
+      "std": 0.2655
+    },
+    "lightgbm_co_24h": {
+      "q05": -0.3817,
+      "q95": 0.459,
+      "std": 0.2659
+    },
+    "xgboost_o3_1h": {
+      "q05": -8.2566,
+      "q95": 8.063,
+      "std": 5.0662
+    },
+    "lightgbm_o3_1h": {
+      "q05": -8.1423,
+      "q95": 8.1654,
+      "std": 5.0792
+    },
+    "xgboost_o3_6h": {
+      "q05": -13.1863,
+      "q95": 10.9087,
+      "std": 7.5124
+    },
+    "lightgbm_o3_6h": {
+      "q05": -13.0834,
+      "q95": 11.2994,
+      "std": 7.5942
+    },
+    "xgboost_o3_12h": {
+      "q05": -14.3713,
+      "q95": 11.1787,
+      "std": 7.9356
+    },
+    "lightgbm_o3_12h": {
+      "q05": -14.1259,
+      "q95": 11.5246,
+      "std": 7.9607
+    },
+    "xgboost_o3_24h": {
+      "q05": -13.7748,
+      "q95": 12.0135,
+      "std": 7.9854
+    },
+    "lightgbm_o3_24h": {
+      "q05": -13.7582,
+      "q95": 12.1322,
+      "std": 8.0379
+    }
+  },
+  "sample_test_series": {
+    "pm25_1h": [
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 235.55,
+        "xgboost": 271.56,
+        "lightgbm": 280.62,
+        "persistence": 262.64
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 181.3,
+        "xgboost": 225.79,
+        "lightgbm": 220.41,
+        "persistence": 235.55
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 134.95,
+        "xgboost": 174.47,
+        "lightgbm": 173.95,
+        "persistence": 181.3
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 120.17,
+        "xgboost": 133.61,
+        "lightgbm": 128.4,
+        "persistence": 134.95
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 87.87,
+        "xgboost": 120.18,
+        "lightgbm": 114.72,
+        "persistence": 120.17
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 89.5,
+        "xgboost": 92.97,
+        "lightgbm": 93.63,
+        "persistence": 87.87
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 88.24,
+        "xgboost": 100.89,
+        "lightgbm": 98.06,
+        "persistence": 89.5
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 83.82,
+        "xgboost": 103.66,
+        "lightgbm": 109.25,
+        "persistence": 88.24
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 84.36,
+        "xgboost": 104.19,
+        "lightgbm": 105.07,
+        "persistence": 83.82
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 110.61,
+        "xgboost": 106.82,
+        "lightgbm": 109.58,
+        "persistence": 84.36
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 139.29,
+        "xgboost": 138.44,
+        "lightgbm": 138.19,
+        "persistence": 110.61
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 126.08,
+        "xgboost": 163.03,
+        "lightgbm": 157.21,
+        "persistence": 139.29
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 120.45,
+        "xgboost": 148.9,
+        "lightgbm": 146.92,
+        "persistence": 126.08
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 166.19,
+        "xgboost": 140.84,
+        "lightgbm": 134.97,
+        "persistence": 120.45
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 169.18,
+        "xgboost": 168.25,
+        "lightgbm": 163.76,
+        "persistence": 166.19
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 165.1,
+        "xgboost": 162.22,
+        "lightgbm": 152.96,
+        "persistence": 169.18
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 184.47,
+        "xgboost": 171.15,
+        "lightgbm": 166.58,
+        "persistence": 165.1
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 200.02,
+        "xgboost": 185.81,
+        "lightgbm": 191.57,
+        "persistence": 184.47
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 201.62,
+        "xgboost": 202.71,
+        "lightgbm": 202.57,
+        "persistence": 200.02
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 188.84,
+        "xgboost": 209.52,
+        "lightgbm": 204.46,
+        "persistence": 201.62
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 199.05,
+        "xgboost": 192.57,
+        "lightgbm": 198.48,
+        "persistence": 188.84
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 252.93,
+        "xgboost": 206.01,
+        "lightgbm": 208.85,
+        "persistence": 199.05
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 299.24,
+        "xgboost": 252.53,
+        "lightgbm": 255.07,
+        "persistence": 252.93
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 374.54,
+        "xgboost": 303.63,
+        "lightgbm": 303.7,
+        "persistence": 299.24
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 480.0,
+        "xgboost": 352.89,
+        "lightgbm": 329.63,
+        "persistence": 374.54
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 415.09,
+        "xgboost": 353.79,
+        "lightgbm": 337.26,
+        "persistence": 480.0
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 312.06,
+        "xgboost": 322.74,
+        "lightgbm": 326.56,
+        "persistence": 415.09
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 305.9,
+        "xgboost": 257.13,
+        "lightgbm": 241.56,
+        "persistence": 312.06
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 244.9,
+        "xgboost": 253.82,
+        "lightgbm": 232.23,
+        "persistence": 305.9
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 209.61,
+        "xgboost": 231.24,
+        "lightgbm": 223.15,
+        "persistence": 244.9
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 201.87,
+        "xgboost": 210.64,
+        "lightgbm": 213.29,
+        "persistence": 209.61
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 205.34,
+        "xgboost": 217.37,
+        "lightgbm": 217.02,
+        "persistence": 201.87
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 254.24,
+        "xgboost": 225.01,
+        "lightgbm": 234.32,
+        "persistence": 205.34
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 271.78,
+        "xgboost": 274.83,
+        "lightgbm": 278.36,
+        "persistence": 254.24
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 293.46,
+        "xgboost": 299.43,
+        "lightgbm": 300.56,
+        "persistence": 271.78
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 262.02,
+        "xgboost": 313.75,
+        "lightgbm": 314.25,
+        "persistence": 293.46
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 299.65,
+        "xgboost": 277.62,
+        "lightgbm": 265.62,
+        "persistence": 262.02
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 317.84,
+        "xgboost": 280.0,
+        "lightgbm": 273.05,
+        "persistence": 299.65
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 254.56,
+        "xgboost": 277.5,
+        "lightgbm": 264.38,
+        "persistence": 317.84
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 177.59,
+        "xgboost": 198.24,
+        "lightgbm": 196.11,
+        "persistence": 254.56
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 179.79,
+        "xgboost": 182.58,
+        "lightgbm": 204.48,
+        "persistence": 177.59
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 235.22,
+        "xgboost": 193.95,
+        "lightgbm": 187.47,
+        "persistence": 179.79
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 259.28,
+        "xgboost": 237.38,
+        "lightgbm": 233.37,
+        "persistence": 235.22
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 256.33,
+        "xgboost": 259.69,
+        "lightgbm": 258.01,
+        "persistence": 259.28
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 206.25,
+        "xgboost": 247.09,
+        "lightgbm": 258.86,
+        "persistence": 256.33
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 210.33,
+        "xgboost": 228.12,
+        "lightgbm": 230.41,
+        "persistence": 206.25
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 242.55,
+        "xgboost": 227.49,
+        "lightgbm": 220.87,
+        "persistence": 210.33
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 283.94,
+        "xgboost": 253.79,
+        "lightgbm": 240.56,
+        "persistence": 242.55
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 368.83,
+        "xgboost": 287.19,
+        "lightgbm": 288.14,
+        "persistence": 283.94
+      },
+      {
+        "timestamp": "2026-12-09T09:00:00",
+        "actual": 290.59,
+        "xgboost": 314.89,
+        "lightgbm": 314.19,
+        "persistence": 368.83
+      },
+      {
+        "timestamp": "2026-12-09T10:00:00",
+        "actual": 235.91,
+        "xgboost": 259.35,
+        "lightgbm": 262.36,
+        "persistence": 290.59
+      },
+      {
+        "timestamp": "2026-12-09T11:00:00",
+        "actual": 234.39,
+        "xgboost": 211.05,
+        "lightgbm": 191.51,
+        "persistence": 235.91
+      },
+      {
+        "timestamp": "2026-12-09T12:00:00",
+        "actual": 221.68,
+        "xgboost": 210.09,
+        "lightgbm": 201.09,
+        "persistence": 234.39
+      },
+      {
+        "timestamp": "2026-12-09T13:00:00",
+        "actual": 272.77,
+        "xgboost": 204.02,
+        "lightgbm": 199.44,
+        "persistence": 221.68
+      },
+      {
+        "timestamp": "2026-12-09T14:00:00",
+        "actual": 282.04,
+        "xgboost": 251.1,
+        "lightgbm": 242.56,
+        "persistence": 272.77
+      },
+      {
+        "timestamp": "2026-12-09T15:00:00",
+        "actual": 303.97,
+        "xgboost": 273.97,
+        "lightgbm": 256.03,
+        "persistence": 282.04
+      },
+      {
+        "timestamp": "2026-12-09T16:00:00",
+        "actual": 431.73,
+        "xgboost": 311.86,
+        "lightgbm": 302.39,
+        "persistence": 303.97
+      },
+      {
+        "timestamp": "2026-12-09T17:00:00",
+        "actual": 528.31,
+        "xgboost": 389.97,
+        "lightgbm": 390.88,
+        "persistence": 431.73
+      },
+      {
+        "timestamp": "2026-12-09T18:00:00",
+        "actual": 473.22,
+        "xgboost": 391.67,
+        "lightgbm": 371.13,
+        "persistence": 528.31
+      },
+      {
+        "timestamp": "2026-12-09T19:00:00",
+        "actual": 330.18,
+        "xgboost": 373.21,
+        "lightgbm": 358.53,
+        "persistence": 473.22
+      },
+      {
+        "timestamp": "2026-12-09T20:00:00",
+        "actual": 326.18,
+        "xgboost": 362.61,
+        "lightgbm": 334.31,
+        "persistence": 330.18
+      },
+      {
+        "timestamp": "2026-12-09T21:00:00",
+        "actual": 281.58,
+        "xgboost": 332.11,
+        "lightgbm": 322.8,
+        "persistence": 326.18
+      },
+      {
+        "timestamp": "2026-12-09T22:00:00",
+        "actual": 302.2,
+        "xgboost": 243.23,
+        "lightgbm": 235.31,
+        "persistence": 281.58
+      },
+      {
+        "timestamp": "2026-12-09T23:00:00",
+        "actual": 281.14,
+        "xgboost": 225.91,
+        "lightgbm": 221.59,
+        "persistence": 302.2
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00",
+        "actual": 266.63,
+        "xgboost": 259.23,
+        "lightgbm": 259.14,
+        "persistence": 281.14
+      },
+      {
+        "timestamp": "2026-12-10T01:00:00",
+        "actual": 240.03,
+        "xgboost": 255.09,
+        "lightgbm": 259.66,
+        "persistence": 266.63
+      },
+      {
+        "timestamp": "2026-12-10T02:00:00",
+        "actual": 274.7,
+        "xgboost": 228.75,
+        "lightgbm": 238.43,
+        "persistence": 240.03
+      },
+      {
+        "timestamp": "2026-12-10T03:00:00",
+        "actual": 354.49,
+        "xgboost": 257.73,
+        "lightgbm": 250.66,
+        "persistence": 274.7
+      },
+      {
+        "timestamp": "2026-12-10T04:00:00",
+        "actual": 315.31,
+        "xgboost": 335.3,
+        "lightgbm": 332.54,
+        "persistence": 354.49
+      },
+      {
+        "timestamp": "2026-12-10T05:00:00",
+        "actual": 309.88,
+        "xgboost": 299.34,
+        "lightgbm": 280.44,
+        "persistence": 315.31
+      },
+      {
+        "timestamp": "2026-12-10T06:00:00",
+        "actual": 434.71,
+        "xgboost": 305.38,
+        "lightgbm": 297.07,
+        "persistence": 309.88
+      },
+      {
+        "timestamp": "2026-12-10T07:00:00",
+        "actual": 361.93,
+        "xgboost": 353.1,
+        "lightgbm": 340.54,
+        "persistence": 434.71
+      }
+    ],
+    "pm25_6h": [
+      {
+        "timestamp": "2026-12-07T03:00:00",
+        "actual": 235.55,
+        "xgboost": 226.85,
+        "lightgbm": 265.09,
+        "persistence": 208.31
+      },
+      {
+        "timestamp": "2026-12-07T04:00:00",
+        "actual": 181.3,
+        "xgboost": 256.82,
+        "lightgbm": 267.14,
+        "persistence": 219.43
+      },
+      {
+        "timestamp": "2026-12-07T05:00:00",
+        "actual": 134.95,
+        "xgboost": 248.43,
+        "lightgbm": 253.57,
+        "persistence": 294.15
+      },
+      {
+        "timestamp": "2026-12-07T06:00:00",
+        "actual": 120.17,
+        "xgboost": 210.79,
+        "lightgbm": 197.95,
+        "persistence": 329.27
+      },
+      {
+        "timestamp": "2026-12-07T07:00:00",
+        "actual": 87.87,
+        "xgboost": 204.55,
+        "lightgbm": 192.32,
+        "persistence": 339.1
+      },
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 89.5,
+        "xgboost": 180.52,
+        "lightgbm": 172.28,
+        "persistence": 262.64
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 88.24,
+        "xgboost": 188.43,
+        "lightgbm": 168.94,
+        "persistence": 235.55
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 83.82,
+        "xgboost": 179.68,
+        "lightgbm": 168.07,
+        "persistence": 181.3
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 84.36,
+        "xgboost": 182.93,
+        "lightgbm": 165.17,
+        "persistence": 134.95
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 110.61,
+        "xgboost": 187.66,
+        "lightgbm": 172.44,
+        "persistence": 120.17
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 139.29,
+        "xgboost": 188.78,
+        "lightgbm": 197.91,
+        "persistence": 87.87
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 126.08,
+        "xgboost": 215.49,
+        "lightgbm": 224.85,
+        "persistence": 89.5
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 120.45,
+        "xgboost": 203.19,
+        "lightgbm": 197.62,
+        "persistence": 88.24
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 166.19,
+        "xgboost": 183.36,
+        "lightgbm": 195.52,
+        "persistence": 83.82
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 169.18,
+        "xgboost": 165.14,
+        "lightgbm": 162.59,
+        "persistence": 84.36
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 165.1,
+        "xgboost": 133.21,
+        "lightgbm": 144.81,
+        "persistence": 110.61
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 184.47,
+        "xgboost": 150.09,
+        "lightgbm": 152.04,
+        "persistence": 139.29
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 200.02,
+        "xgboost": 135.78,
+        "lightgbm": 142.63,
+        "persistence": 126.08
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 201.62,
+        "xgboost": 133.09,
+        "lightgbm": 148.67,
+        "persistence": 120.45
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 188.84,
+        "xgboost": 182.71,
+        "lightgbm": 167.09,
+        "persistence": 166.19
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 199.05,
+        "xgboost": 180.68,
+        "lightgbm": 176.27,
+        "persistence": 169.18
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 252.93,
+        "xgboost": 218.72,
+        "lightgbm": 207.62,
+        "persistence": 165.1
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 299.24,
+        "xgboost": 246.91,
+        "lightgbm": 216.93,
+        "persistence": 184.47
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 374.54,
+        "xgboost": 263.96,
+        "lightgbm": 235.7,
+        "persistence": 200.02
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 480.0,
+        "xgboost": 275.44,
+        "lightgbm": 261.8,
+        "persistence": 201.62
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 415.09,
+        "xgboost": 266.13,
+        "lightgbm": 249.86,
+        "persistence": 188.84
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 312.06,
+        "xgboost": 226.68,
+        "lightgbm": 214.08,
+        "persistence": 199.05
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 305.9,
+        "xgboost": 216.15,
+        "lightgbm": 178.76,
+        "persistence": 252.93
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 244.9,
+        "xgboost": 204.4,
+        "lightgbm": 191.31,
+        "persistence": 299.24
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 209.61,
+        "xgboost": 201.01,
+        "lightgbm": 210.83,
+        "persistence": 374.54
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 201.87,
+        "xgboost": 221.06,
+        "lightgbm": 229.7,
+        "persistence": 480.0
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 205.34,
+        "xgboost": 214.96,
+        "lightgbm": 236.06,
+        "persistence": 415.09
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 254.24,
+        "xgboost": 216.72,
+        "lightgbm": 229.93,
+        "persistence": 312.06
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 271.78,
+        "xgboost": 254.7,
+        "lightgbm": 257.03,
+        "persistence": 305.9
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 293.46,
+        "xgboost": 325.66,
+        "lightgbm": 329.03,
+        "persistence": 244.9
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 262.02,
+        "xgboost": 321.47,
+        "lightgbm": 324.12,
+        "persistence": 209.61
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 299.65,
+        "xgboost": 348.32,
+        "lightgbm": 340.74,
+        "persistence": 201.87
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 317.84,
+        "xgboost": 310.01,
+        "lightgbm": 311.22,
+        "persistence": 205.34
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 254.56,
+        "xgboost": 274.52,
+        "lightgbm": 281.6,
+        "persistence": 254.24
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 177.59,
+        "xgboost": 212.78,
+        "lightgbm": 188.63,
+        "persistence": 271.78
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 179.79,
+        "xgboost": 225.15,
+        "lightgbm": 210.55,
+        "persistence": 293.46
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 235.22,
+        "xgboost": 213.52,
+        "lightgbm": 202.64,
+        "persistence": 262.02
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 259.28,
+        "xgboost": 214.31,
+        "lightgbm": 217.07,
+        "persistence": 299.65
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 256.33,
+        "xgboost": 208.64,
+        "lightgbm": 231.23,
+        "persistence": 317.84
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 206.25,
+        "xgboost": 224.43,
+        "lightgbm": 240.33,
+        "persistence": 254.56
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 210.33,
+        "xgboost": 236.3,
+        "lightgbm": 248.4,
+        "persistence": 177.59
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 242.55,
+        "xgboost": 241.16,
+        "lightgbm": 243.19,
+        "persistence": 179.79
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 283.94,
+        "xgboost": 270.13,
+        "lightgbm": 275.01,
+        "persistence": 235.22
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 368.83,
+        "xgboost": 272.99,
+        "lightgbm": 270.68,
+        "persistence": 259.28
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 290.59,
+        "xgboost": 268.17,
+        "lightgbm": 261.97,
+        "persistence": 256.33
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 235.91,
+        "xgboost": 222.68,
+        "lightgbm": 202.19,
+        "persistence": 206.25
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 234.39,
+        "xgboost": 176.07,
+        "lightgbm": 170.33,
+        "persistence": 210.33
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 221.68,
+        "xgboost": 180.94,
+        "lightgbm": 173.51,
+        "persistence": 242.55
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 272.77,
+        "xgboost": 185.16,
+        "lightgbm": 180.0,
+        "persistence": 283.94
+      },
+      {
+        "timestamp": "2026-12-09T09:00:00",
+        "actual": 282.04,
+        "xgboost": 183.64,
+        "lightgbm": 198.11,
+        "persistence": 368.83
+      },
+      {
+        "timestamp": "2026-12-09T10:00:00",
+        "actual": 303.97,
+        "xgboost": 192.41,
+        "lightgbm": 193.02,
+        "persistence": 290.59
+      },
+      {
+        "timestamp": "2026-12-09T11:00:00",
+        "actual": 431.73,
+        "xgboost": 226.34,
+        "lightgbm": 255.67,
+        "persistence": 235.91
+      },
+      {
+        "timestamp": "2026-12-09T12:00:00",
+        "actual": 528.31,
+        "xgboost": 241.1,
+        "lightgbm": 257.21,
+        "persistence": 234.39
+      },
+      {
+        "timestamp": "2026-12-09T13:00:00",
+        "actual": 473.22,
+        "xgboost": 286.52,
+        "lightgbm": 286.44,
+        "persistence": 221.68
+      },
+      {
+        "timestamp": "2026-12-09T14:00:00",
+        "actual": 330.18,
+        "xgboost": 314.53,
+        "lightgbm": 315.53,
+        "persistence": 272.77
+      },
+      {
+        "timestamp": "2026-12-09T15:00:00",
+        "actual": 326.18,
+        "xgboost": 323.12,
+        "lightgbm": 306.59,
+        "persistence": 282.04
+      },
+      {
+        "timestamp": "2026-12-09T16:00:00",
+        "actual": 281.58,
+        "xgboost": 271.09,
+        "lightgbm": 260.93,
+        "persistence": 303.97
+      },
+      {
+        "timestamp": "2026-12-09T17:00:00",
+        "actual": 302.2,
+        "xgboost": 237.2,
+        "lightgbm": 230.79,
+        "persistence": 431.73
+      },
+      {
+        "timestamp": "2026-12-09T18:00:00",
+        "actual": 281.14,
+        "xgboost": 223.81,
+        "lightgbm": 215.56,
+        "persistence": 528.31
+      },
+      {
+        "timestamp": "2026-12-09T19:00:00",
+        "actual": 266.63,
+        "xgboost": 236.58,
+        "lightgbm": 231.4,
+        "persistence": 473.22
+      },
+      {
+        "timestamp": "2026-12-09T20:00:00",
+        "actual": 240.03,
+        "xgboost": 212.15,
+        "lightgbm": 207.62,
+        "persistence": 330.18
+      },
+      {
+        "timestamp": "2026-12-09T21:00:00",
+        "actual": 274.7,
+        "xgboost": 209.14,
+        "lightgbm": 205.63,
+        "persistence": 326.18
+      },
+      {
+        "timestamp": "2026-12-09T22:00:00",
+        "actual": 354.49,
+        "xgboost": 206.73,
+        "lightgbm": 215.21,
+        "persistence": 281.58
+      },
+      {
+        "timestamp": "2026-12-09T23:00:00",
+        "actual": 315.31,
+        "xgboost": 226.39,
+        "lightgbm": 229.31,
+        "persistence": 302.2
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00",
+        "actual": 309.88,
+        "xgboost": 236.7,
+        "lightgbm": 233.05,
+        "persistence": 281.14
+      },
+      {
+        "timestamp": "2026-12-10T01:00:00",
+        "actual": 434.71,
+        "xgboost": 253.82,
+        "lightgbm": 239.94,
+        "persistence": 266.63
+      },
+      {
+        "timestamp": "2026-12-10T02:00:00",
+        "actual": 361.93,
+        "xgboost": 263.15,
+        "lightgbm": 242.69,
+        "persistence": 240.03
+      }
+    ],
+    "pm25_24h": [
+      {
+        "timestamp": "2026-12-06T09:00:00",
+        "actual": 235.55,
+        "xgboost": 227.61,
+        "lightgbm": 247.92,
+        "persistence": 193.54
+      },
+      {
+        "timestamp": "2026-12-06T10:00:00",
+        "actual": 181.3,
+        "xgboost": 224.27,
+        "lightgbm": 238.48,
+        "persistence": 134.04
+      },
+      {
+        "timestamp": "2026-12-06T11:00:00",
+        "actual": 134.95,
+        "xgboost": 219.22,
+        "lightgbm": 223.59,
+        "persistence": 130.77
+      },
+      {
+        "timestamp": "2026-12-06T12:00:00",
+        "actual": 120.17,
+        "xgboost": 206.0,
+        "lightgbm": 204.67,
+        "persistence": 124.23
+      },
+      {
+        "timestamp": "2026-12-06T13:00:00",
+        "actual": 87.87,
+        "xgboost": 197.89,
+        "lightgbm": 205.59,
+        "persistence": 139.86
+      },
+      {
+        "timestamp": "2026-12-06T14:00:00",
+        "actual": 89.5,
+        "xgboost": 189.17,
+        "lightgbm": 197.4,
+        "persistence": 112.93
+      },
+      {
+        "timestamp": "2026-12-06T15:00:00",
+        "actual": 88.24,
+        "xgboost": 194.26,
+        "lightgbm": 198.43,
+        "persistence": 85.1
+      },
+      {
+        "timestamp": "2026-12-06T16:00:00",
+        "actual": 83.82,
+        "xgboost": 191.76,
+        "lightgbm": 204.18,
+        "persistence": 121.8
+      },
+      {
+        "timestamp": "2026-12-06T17:00:00",
+        "actual": 84.36,
+        "xgboost": 213.82,
+        "lightgbm": 228.28,
+        "persistence": 144.62
+      },
+      {
+        "timestamp": "2026-12-06T18:00:00",
+        "actual": 110.61,
+        "xgboost": 230.05,
+        "lightgbm": 249.22,
+        "persistence": 124.0
+      },
+      {
+        "timestamp": "2026-12-06T19:00:00",
+        "actual": 139.29,
+        "xgboost": 235.28,
+        "lightgbm": 257.25,
+        "persistence": 127.63
+      },
+      {
+        "timestamp": "2026-12-06T20:00:00",
+        "actual": 126.08,
+        "xgboost": 237.75,
+        "lightgbm": 249.42,
+        "persistence": 143.97
+      },
+      {
+        "timestamp": "2026-12-06T21:00:00",
+        "actual": 120.45,
+        "xgboost": 233.94,
+        "lightgbm": 252.13,
+        "persistence": 205.51
+      },
+      {
+        "timestamp": "2026-12-06T22:00:00",
+        "actual": 166.19,
+        "xgboost": 236.6,
+        "lightgbm": 240.99,
+        "persistence": 195.65
+      },
+      {
+        "timestamp": "2026-12-06T23:00:00",
+        "actual": 169.18,
+        "xgboost": 224.29,
+        "lightgbm": 226.54,
+        "persistence": 162.79
+      },
+      {
+        "timestamp": "2026-12-07T00:00:00",
+        "actual": 165.1,
+        "xgboost": 188.53,
+        "lightgbm": 204.22,
+        "persistence": 165.94
+      },
+      {
+        "timestamp": "2026-12-07T01:00:00",
+        "actual": 184.47,
+        "xgboost": 209.33,
+        "lightgbm": 202.33,
+        "persistence": 177.87
+      },
+      {
+        "timestamp": "2026-12-07T02:00:00",
+        "actual": 200.02,
+        "xgboost": 197.97,
+        "lightgbm": 209.94,
+        "persistence": 159.52
+      },
+      {
+        "timestamp": "2026-12-07T03:00:00",
+        "actual": 201.62,
+        "xgboost": 200.8,
+        "lightgbm": 194.75,
+        "persistence": 208.31
+      },
+      {
+        "timestamp": "2026-12-07T04:00:00",
+        "actual": 188.84,
+        "xgboost": 201.03,
+        "lightgbm": 204.1,
+        "persistence": 219.43
+      },
+      {
+        "timestamp": "2026-12-07T05:00:00",
+        "actual": 199.05,
+        "xgboost": 213.44,
+        "lightgbm": 214.57,
+        "persistence": 294.15
+      },
+      {
+        "timestamp": "2026-12-07T06:00:00",
+        "actual": 252.93,
+        "xgboost": 217.36,
+        "lightgbm": 228.73,
+        "persistence": 329.27
+      },
+      {
+        "timestamp": "2026-12-07T07:00:00",
+        "actual": 299.24,
+        "xgboost": 220.53,
+        "lightgbm": 229.97,
+        "persistence": 339.1
+      },
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 374.54,
+        "xgboost": 216.67,
+        "lightgbm": 229.86,
+        "persistence": 262.64
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 480.0,
+        "xgboost": 220.11,
+        "lightgbm": 217.65,
+        "persistence": 235.55
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 415.09,
+        "xgboost": 207.84,
+        "lightgbm": 217.68,
+        "persistence": 181.3
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 312.06,
+        "xgboost": 196.03,
+        "lightgbm": 197.81,
+        "persistence": 134.95
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 305.9,
+        "xgboost": 178.98,
+        "lightgbm": 198.43,
+        "persistence": 120.17
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 244.9,
+        "xgboost": 164.8,
+        "lightgbm": 171.86,
+        "persistence": 87.87
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 209.61,
+        "xgboost": 161.12,
+        "lightgbm": 173.4,
+        "persistence": 89.5
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 201.87,
+        "xgboost": 152.91,
+        "lightgbm": 155.49,
+        "persistence": 88.24
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 205.34,
+        "xgboost": 151.77,
+        "lightgbm": 191.98,
+        "persistence": 83.82
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 254.24,
+        "xgboost": 166.83,
+        "lightgbm": 189.02,
+        "persistence": 84.36
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 271.78,
+        "xgboost": 214.41,
+        "lightgbm": 228.91,
+        "persistence": 110.61
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 293.46,
+        "xgboost": 235.15,
+        "lightgbm": 241.31,
+        "persistence": 139.29
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 262.02,
+        "xgboost": 233.66,
+        "lightgbm": 239.32,
+        "persistence": 126.08
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 299.65,
+        "xgboost": 233.89,
+        "lightgbm": 254.29,
+        "persistence": 120.45
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 317.84,
+        "xgboost": 223.93,
+        "lightgbm": 232.18,
+        "persistence": 166.19
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 254.56,
+        "xgboost": 219.45,
+        "lightgbm": 195.59,
+        "persistence": 169.18
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 177.59,
+        "xgboost": 186.38,
+        "lightgbm": 169.21,
+        "persistence": 165.1
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 179.79,
+        "xgboost": 186.78,
+        "lightgbm": 157.96,
+        "persistence": 184.47
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 235.22,
+        "xgboost": 184.37,
+        "lightgbm": 153.46,
+        "persistence": 200.02
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 259.28,
+        "xgboost": 184.97,
+        "lightgbm": 164.12,
+        "persistence": 201.62
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 256.33,
+        "xgboost": 187.42,
+        "lightgbm": 176.58,
+        "persistence": 188.84
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 206.25,
+        "xgboost": 198.45,
+        "lightgbm": 186.48,
+        "persistence": 199.05
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 210.33,
+        "xgboost": 218.07,
+        "lightgbm": 210.45,
+        "persistence": 252.93
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 242.55,
+        "xgboost": 225.5,
+        "lightgbm": 221.16,
+        "persistence": 299.24
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 283.94,
+        "xgboost": 224.28,
+        "lightgbm": 225.26,
+        "persistence": 374.54
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 368.83,
+        "xgboost": 230.32,
+        "lightgbm": 215.48,
+        "persistence": 480.0
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 290.59,
+        "xgboost": 219.49,
+        "lightgbm": 218.69,
+        "persistence": 415.09
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 235.91,
+        "xgboost": 201.22,
+        "lightgbm": 184.51,
+        "persistence": 312.06
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 234.39,
+        "xgboost": 181.38,
+        "lightgbm": 162.48,
+        "persistence": 305.9
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 221.68,
+        "xgboost": 162.49,
+        "lightgbm": 146.42,
+        "persistence": 244.9
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 272.77,
+        "xgboost": 153.53,
+        "lightgbm": 180.28,
+        "persistence": 209.61
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 282.04,
+        "xgboost": 150.74,
+        "lightgbm": 177.99,
+        "persistence": 201.87
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 303.97,
+        "xgboost": 165.48,
+        "lightgbm": 224.11,
+        "persistence": 205.34
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 431.73,
+        "xgboost": 185.82,
+        "lightgbm": 232.67,
+        "persistence": 254.24
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 528.31,
+        "xgboost": 234.63,
+        "lightgbm": 300.17,
+        "persistence": 271.78
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 473.22,
+        "xgboost": 262.12,
+        "lightgbm": 346.61,
+        "persistence": 293.46
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 330.18,
+        "xgboost": 259.01,
+        "lightgbm": 344.63,
+        "persistence": 262.02
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 326.18,
+        "xgboost": 262.12,
+        "lightgbm": 345.2,
+        "persistence": 299.65
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 281.58,
+        "xgboost": 248.75,
+        "lightgbm": 276.59,
+        "persistence": 317.84
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 302.2,
+        "xgboost": 216.69,
+        "lightgbm": 252.34,
+        "persistence": 254.56
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 281.14,
+        "xgboost": 164.44,
+        "lightgbm": 188.76,
+        "persistence": 177.59
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 266.63,
+        "xgboost": 166.28,
+        "lightgbm": 186.05,
+        "persistence": 179.79
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 240.03,
+        "xgboost": 182.75,
+        "lightgbm": 186.88,
+        "persistence": 235.22
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 274.7,
+        "xgboost": 198.68,
+        "lightgbm": 208.06,
+        "persistence": 259.28
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 354.49,
+        "xgboost": 194.58,
+        "lightgbm": 213.5,
+        "persistence": 256.33
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 315.31,
+        "xgboost": 196.23,
+        "lightgbm": 196.39,
+        "persistence": 206.25
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 309.88,
+        "xgboost": 205.06,
+        "lightgbm": 219.59,
+        "persistence": 210.33
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 434.71,
+        "xgboost": 216.49,
+        "lightgbm": 226.51,
+        "persistence": 242.55
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 361.93,
+        "xgboost": 218.3,
+        "lightgbm": 244.3,
+        "persistence": 283.94
+      }
+    ],
+    "pm10_1h": [
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 611.23,
+        "xgboost": 591.91,
+        "lightgbm": 595.45,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 540.58,
+        "xgboost": 579.61,
+        "lightgbm": 573.83,
+        "persistence": 611.23
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 374.68,
+        "xgboost": 476.63,
+        "lightgbm": 479.12,
+        "persistence": 540.58
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 325.44,
+        "xgboost": 366.44,
+        "lightgbm": 363.0,
+        "persistence": 374.68
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 245.37,
+        "xgboost": 308.3,
+        "lightgbm": 310.16,
+        "persistence": 325.44
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 208.07,
+        "xgboost": 247.64,
+        "lightgbm": 251.07,
+        "persistence": 245.37
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 216.53,
+        "xgboost": 230.55,
+        "lightgbm": 223.7,
+        "persistence": 208.07
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 204.46,
+        "xgboost": 251.4,
+        "lightgbm": 257.15,
+        "persistence": 216.53
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 237.31,
+        "xgboost": 247.53,
+        "lightgbm": 238.33,
+        "persistence": 204.46
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 338.73,
+        "xgboost": 284.77,
+        "lightgbm": 273.37,
+        "persistence": 237.31
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 496.12,
+        "xgboost": 386.33,
+        "lightgbm": 382.22,
+        "persistence": 338.73
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 522.21,
+        "xgboost": 531.74,
+        "lightgbm": 511.02,
+        "persistence": 496.12
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 515.9,
+        "xgboost": 529.27,
+        "lightgbm": 529.59,
+        "persistence": 522.21
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 452.21,
+        "xgboost": 509.64,
+        "lightgbm": 530.68,
+        "persistence": 515.9
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 337.37,
+        "xgboost": 418.13,
+        "lightgbm": 436.95,
+        "persistence": 452.21
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 309.45,
+        "xgboost": 298.11,
+        "lightgbm": 310.92,
+        "persistence": 337.37
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 423.18,
+        "xgboost": 333.07,
+        "lightgbm": 338.15,
+        "persistence": 309.45
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 409.66,
+        "xgboost": 426.34,
+        "lightgbm": 437.99,
+        "persistence": 423.18
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 479.2,
+        "xgboost": 415.26,
+        "lightgbm": 426.0,
+        "persistence": 409.66
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 591.58,
+        "xgboost": 473.42,
+        "lightgbm": 489.4,
+        "persistence": 479.2
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 620.0,
+        "xgboost": 541.83,
+        "lightgbm": 536.86,
+        "persistence": 591.58
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 620.0,
+        "xgboost": 593.37,
+        "lightgbm": 588.32,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 570.67,
+        "xgboost": 588.64,
+        "lightgbm": 578.95,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 572.22,
+        "xgboost": 560.6,
+        "lightgbm": 550.99,
+        "persistence": 570.67
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 598.62,
+        "xgboost": 556.25,
+        "lightgbm": 538.08,
+        "persistence": 572.22
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 515.81,
+        "xgboost": 584.04,
+        "lightgbm": 599.46,
+        "persistence": 598.62
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 387.01,
+        "xgboost": 465.29,
+        "lightgbm": 474.41,
+        "persistence": 515.81
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 383.29,
+        "xgboost": 367.51,
+        "lightgbm": 351.0,
+        "persistence": 387.01
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 305.65,
+        "xgboost": 354.39,
+        "lightgbm": 358.95,
+        "persistence": 383.29
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 258.0,
+        "xgboost": 330.97,
+        "lightgbm": 324.62,
+        "persistence": 305.65
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 248.12,
+        "xgboost": 275.11,
+        "lightgbm": 281.05,
+        "persistence": 258.0
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 255.01,
+        "xgboost": 288.78,
+        "lightgbm": 290.92,
+        "persistence": 248.12
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 311.75,
+        "xgboost": 291.31,
+        "lightgbm": 308.24,
+        "persistence": 255.01
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 333.77,
+        "xgboost": 372.67,
+        "lightgbm": 361.04,
+        "persistence": 311.75
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 363.72,
+        "xgboost": 392.62,
+        "lightgbm": 386.12,
+        "persistence": 333.77
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 400.67,
+        "xgboost": 407.72,
+        "lightgbm": 400.9,
+        "persistence": 363.72
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 418.08,
+        "xgboost": 434.73,
+        "lightgbm": 437.74,
+        "persistence": 400.67
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 404.35,
+        "xgboost": 415.48,
+        "lightgbm": 418.71,
+        "persistence": 418.08
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 318.96,
+        "xgboost": 393.79,
+        "lightgbm": 395.92,
+        "persistence": 404.35
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 250.27,
+        "xgboost": 292.01,
+        "lightgbm": 270.17,
+        "persistence": 318.96
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 233.42,
+        "xgboost": 275.92,
+        "lightgbm": 279.19,
+        "persistence": 250.27
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 294.04,
+        "xgboost": 263.19,
+        "lightgbm": 270.96,
+        "persistence": 233.42
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 332.16,
+        "xgboost": 312.81,
+        "lightgbm": 331.58,
+        "persistence": 294.04
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 408.13,
+        "xgboost": 353.45,
+        "lightgbm": 362.27,
+        "persistence": 332.16
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 342.4,
+        "xgboost": 423.33,
+        "lightgbm": 409.11,
+        "persistence": 408.13
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 432.49,
+        "xgboost": 387.17,
+        "lightgbm": 386.02,
+        "persistence": 342.4
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 500.28,
+        "xgboost": 452.87,
+        "lightgbm": 443.07,
+        "persistence": 432.49
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 504.45,
+        "xgboost": 499.27,
+        "lightgbm": 507.5,
+        "persistence": 500.28
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 599.3,
+        "xgboost": 511.63,
+        "lightgbm": 500.21,
+        "persistence": 504.45
+      },
+      {
+        "timestamp": "2026-12-09T09:00:00",
+        "actual": 578.05,
+        "xgboost": 563.82,
+        "lightgbm": 575.75,
+        "persistence": 599.3
+      },
+      {
+        "timestamp": "2026-12-09T10:00:00",
+        "actual": 558.76,
+        "xgboost": 485.73,
+        "lightgbm": 481.4,
+        "persistence": 578.05
+      },
+      {
+        "timestamp": "2026-12-09T11:00:00",
+        "actual": 595.75,
+        "xgboost": 458.61,
+        "lightgbm": 477.76,
+        "persistence": 558.76
+      },
+      {
+        "timestamp": "2026-12-09T12:00:00",
+        "actual": 548.35,
+        "xgboost": 535.9,
+        "lightgbm": 475.73,
+        "persistence": 595.75
+      },
+      {
+        "timestamp": "2026-12-09T13:00:00",
+        "actual": 620.0,
+        "xgboost": 477.13,
+        "lightgbm": 482.13,
+        "persistence": 548.35
+      },
+      {
+        "timestamp": "2026-12-09T14:00:00",
+        "actual": 604.06,
+        "xgboost": 545.76,
+        "lightgbm": 538.99,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-09T15:00:00",
+        "actual": 567.88,
+        "xgboost": 577.05,
+        "lightgbm": 575.08,
+        "persistence": 604.06
+      },
+      {
+        "timestamp": "2026-12-09T16:00:00",
+        "actual": 619.7,
+        "xgboost": 563.41,
+        "lightgbm": 558.08,
+        "persistence": 567.88
+      },
+      {
+        "timestamp": "2026-12-09T17:00:00",
+        "actual": 723.22,
+        "xgboost": 605.91,
+        "lightgbm": 593.98,
+        "persistence": 619.7
+      },
+      {
+        "timestamp": "2026-12-09T18:00:00",
+        "actual": 692.95,
+        "xgboost": 611.24,
+        "lightgbm": 610.23,
+        "persistence": 723.22
+      },
+      {
+        "timestamp": "2026-12-09T19:00:00",
+        "actual": 641.3,
+        "xgboost": 594.36,
+        "lightgbm": 612.37,
+        "persistence": 692.95
+      },
+      {
+        "timestamp": "2026-12-09T20:00:00",
+        "actual": 620.0,
+        "xgboost": 582.82,
+        "lightgbm": 581.27,
+        "persistence": 641.3
+      },
+      {
+        "timestamp": "2026-12-09T21:00:00",
+        "actual": 620.0,
+        "xgboost": 556.76,
+        "lightgbm": 566.57,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-09T22:00:00",
+        "actual": 620.0,
+        "xgboost": 546.59,
+        "lightgbm": 563.67,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-09T23:00:00",
+        "actual": 620.0,
+        "xgboost": 508.05,
+        "lightgbm": 497.39,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00",
+        "actual": 426.45,
+        "xgboost": 568.49,
+        "lightgbm": 568.72,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-10T01:00:00",
+        "actual": 401.61,
+        "xgboost": 428.66,
+        "lightgbm": 416.32,
+        "persistence": 426.45
+      },
+      {
+        "timestamp": "2026-12-10T02:00:00",
+        "actual": 548.51,
+        "xgboost": 419.92,
+        "lightgbm": 417.53,
+        "persistence": 401.61
+      },
+      {
+        "timestamp": "2026-12-10T03:00:00",
+        "actual": 620.0,
+        "xgboost": 516.12,
+        "lightgbm": 515.17,
+        "persistence": 548.51
+      },
+      {
+        "timestamp": "2026-12-10T04:00:00",
+        "actual": 601.61,
+        "xgboost": 587.91,
+        "lightgbm": 569.92,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-10T05:00:00",
+        "actual": 620.0,
+        "xgboost": 567.56,
+        "lightgbm": 544.55,
+        "persistence": 601.61
+      },
+      {
+        "timestamp": "2026-12-10T06:00:00",
+        "actual": 620.0,
+        "xgboost": 606.71,
+        "lightgbm": 594.09,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-10T07:00:00",
+        "actual": 619.9,
+        "xgboost": 587.16,
+        "lightgbm": 588.87,
+        "persistence": 620.0
+      }
+    ],
+    "pm10_6h": [
+      {
+        "timestamp": "2026-12-07T03:00:00",
+        "actual": 611.23,
+        "xgboost": 481.59,
+        "lightgbm": 479.44,
+        "persistence": 573.84
+      },
+      {
+        "timestamp": "2026-12-07T04:00:00",
+        "actual": 540.58,
+        "xgboost": 460.87,
+        "lightgbm": 483.82,
+        "persistence": 549.88
+      },
+      {
+        "timestamp": "2026-12-07T05:00:00",
+        "actual": 374.68,
+        "xgboost": 435.67,
+        "lightgbm": 453.95,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T06:00:00",
+        "actual": 325.44,
+        "xgboost": 437.51,
+        "lightgbm": 421.32,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T07:00:00",
+        "actual": 245.37,
+        "xgboost": 401.2,
+        "lightgbm": 404.67,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 208.07,
+        "xgboost": 386.35,
+        "lightgbm": 393.38,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 216.53,
+        "xgboost": 400.06,
+        "lightgbm": 413.46,
+        "persistence": 611.23
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 204.46,
+        "xgboost": 417.38,
+        "lightgbm": 442.05,
+        "persistence": 540.58
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 237.31,
+        "xgboost": 423.76,
+        "lightgbm": 463.62,
+        "persistence": 374.68
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 338.73,
+        "xgboost": 415.2,
+        "lightgbm": 418.64,
+        "persistence": 325.44
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 496.12,
+        "xgboost": 420.32,
+        "lightgbm": 465.88,
+        "persistence": 245.37
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 522.21,
+        "xgboost": 407.47,
+        "lightgbm": 394.71,
+        "persistence": 208.07
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 515.9,
+        "xgboost": 430.92,
+        "lightgbm": 423.48,
+        "persistence": 216.53
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 452.21,
+        "xgboost": 374.11,
+        "lightgbm": 360.62,
+        "persistence": 204.46
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 337.37,
+        "xgboost": 333.21,
+        "lightgbm": 360.79,
+        "persistence": 237.31
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 309.45,
+        "xgboost": 268.79,
+        "lightgbm": 268.95,
+        "persistence": 338.73
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 423.18,
+        "xgboost": 349.59,
+        "lightgbm": 313.62,
+        "persistence": 496.12
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 409.66,
+        "xgboost": 381.96,
+        "lightgbm": 349.11,
+        "persistence": 522.21
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 479.2,
+        "xgboost": 370.12,
+        "lightgbm": 373.04,
+        "persistence": 515.9
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 591.58,
+        "xgboost": 341.93,
+        "lightgbm": 351.12,
+        "persistence": 452.21
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 620.0,
+        "xgboost": 316.27,
+        "lightgbm": 329.26,
+        "persistence": 337.37
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 620.0,
+        "xgboost": 363.61,
+        "lightgbm": 353.81,
+        "persistence": 309.45
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 570.67,
+        "xgboost": 454.12,
+        "lightgbm": 470.46,
+        "persistence": 423.18
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 572.22,
+        "xgboost": 475.9,
+        "lightgbm": 477.52,
+        "persistence": 409.66
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 598.62,
+        "xgboost": 497.11,
+        "lightgbm": 506.08,
+        "persistence": 479.2
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 515.81,
+        "xgboost": 490.05,
+        "lightgbm": 501.66,
+        "persistence": 591.58
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 387.01,
+        "xgboost": 435.04,
+        "lightgbm": 491.21,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 383.29,
+        "xgboost": 415.88,
+        "lightgbm": 432.81,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 305.65,
+        "xgboost": 382.37,
+        "lightgbm": 419.06,
+        "persistence": 570.67
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 258.0,
+        "xgboost": 402.09,
+        "lightgbm": 422.39,
+        "persistence": 572.22
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 248.12,
+        "xgboost": 427.24,
+        "lightgbm": 435.24,
+        "persistence": 598.62
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 255.01,
+        "xgboost": 400.57,
+        "lightgbm": 406.43,
+        "persistence": 515.81
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 311.75,
+        "xgboost": 414.22,
+        "lightgbm": 397.41,
+        "persistence": 387.01
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 333.77,
+        "xgboost": 488.76,
+        "lightgbm": 442.35,
+        "persistence": 383.29
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 363.72,
+        "xgboost": 541.58,
+        "lightgbm": 512.63,
+        "persistence": 305.65
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 400.67,
+        "xgboost": 476.3,
+        "lightgbm": 465.87,
+        "persistence": 258.0
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 418.08,
+        "xgboost": 478.38,
+        "lightgbm": 465.82,
+        "persistence": 248.12
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 404.35,
+        "xgboost": 455.85,
+        "lightgbm": 444.6,
+        "persistence": 255.01
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 318.96,
+        "xgboost": 416.95,
+        "lightgbm": 407.67,
+        "persistence": 311.75
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 250.27,
+        "xgboost": 318.58,
+        "lightgbm": 307.22,
+        "persistence": 333.77
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 233.42,
+        "xgboost": 345.5,
+        "lightgbm": 352.19,
+        "persistence": 363.72
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 294.04,
+        "xgboost": 393.44,
+        "lightgbm": 384.74,
+        "persistence": 400.67
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 332.16,
+        "xgboost": 398.73,
+        "lightgbm": 392.59,
+        "persistence": 418.08
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 408.13,
+        "xgboost": 418.04,
+        "lightgbm": 429.13,
+        "persistence": 404.35
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 342.4,
+        "xgboost": 377.45,
+        "lightgbm": 379.48,
+        "persistence": 318.96
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 432.49,
+        "xgboost": 396.11,
+        "lightgbm": 384.1,
+        "persistence": 250.27
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 500.28,
+        "xgboost": 393.73,
+        "lightgbm": 361.93,
+        "persistence": 233.42
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 504.45,
+        "xgboost": 436.47,
+        "lightgbm": 393.6,
+        "persistence": 294.04
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 599.3,
+        "xgboost": 460.57,
+        "lightgbm": 434.63,
+        "persistence": 332.16
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 578.05,
+        "xgboost": 457.54,
+        "lightgbm": 432.76,
+        "persistence": 408.13
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 558.76,
+        "xgboost": 353.14,
+        "lightgbm": 368.99,
+        "persistence": 342.4
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 595.75,
+        "xgboost": 337.15,
+        "lightgbm": 343.34,
+        "persistence": 432.49
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 548.35,
+        "xgboost": 339.99,
+        "lightgbm": 353.51,
+        "persistence": 500.28
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 620.0,
+        "xgboost": 340.11,
+        "lightgbm": 359.09,
+        "persistence": 504.45
+      },
+      {
+        "timestamp": "2026-12-09T09:00:00",
+        "actual": 604.06,
+        "xgboost": 372.73,
+        "lightgbm": 396.93,
+        "persistence": 599.3
+      },
+      {
+        "timestamp": "2026-12-09T10:00:00",
+        "actual": 567.88,
+        "xgboost": 380.04,
+        "lightgbm": 399.44,
+        "persistence": 578.05
+      },
+      {
+        "timestamp": "2026-12-09T11:00:00",
+        "actual": 619.7,
+        "xgboost": 431.48,
+        "lightgbm": 444.15,
+        "persistence": 558.76
+      },
+      {
+        "timestamp": "2026-12-09T12:00:00",
+        "actual": 723.22,
+        "xgboost": 496.37,
+        "lightgbm": 483.1,
+        "persistence": 595.75
+      },
+      {
+        "timestamp": "2026-12-09T13:00:00",
+        "actual": 692.95,
+        "xgboost": 548.29,
+        "lightgbm": 533.97,
+        "persistence": 548.35
+      },
+      {
+        "timestamp": "2026-12-09T14:00:00",
+        "actual": 641.3,
+        "xgboost": 570.59,
+        "lightgbm": 560.02,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-09T15:00:00",
+        "actual": 620.0,
+        "xgboost": 513.27,
+        "lightgbm": 509.18,
+        "persistence": 604.06
+      },
+      {
+        "timestamp": "2026-12-09T16:00:00",
+        "actual": 620.0,
+        "xgboost": 494.6,
+        "lightgbm": 495.47,
+        "persistence": 567.88
+      },
+      {
+        "timestamp": "2026-12-09T17:00:00",
+        "actual": 620.0,
+        "xgboost": 477.22,
+        "lightgbm": 462.43,
+        "persistence": 619.7
+      },
+      {
+        "timestamp": "2026-12-09T18:00:00",
+        "actual": 620.0,
+        "xgboost": 446.15,
+        "lightgbm": 412.87,
+        "persistence": 723.22
+      },
+      {
+        "timestamp": "2026-12-09T19:00:00",
+        "actual": 426.45,
+        "xgboost": 430.84,
+        "lightgbm": 432.84,
+        "persistence": 692.95
+      },
+      {
+        "timestamp": "2026-12-09T20:00:00",
+        "actual": 401.61,
+        "xgboost": 409.44,
+        "lightgbm": 462.04,
+        "persistence": 641.3
+      },
+      {
+        "timestamp": "2026-12-09T21:00:00",
+        "actual": 548.51,
+        "xgboost": 419.97,
+        "lightgbm": 459.15,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-09T22:00:00",
+        "actual": 620.0,
+        "xgboost": 440.99,
+        "lightgbm": 459.29,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-09T23:00:00",
+        "actual": 601.61,
+        "xgboost": 465.14,
+        "lightgbm": 451.42,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00",
+        "actual": 620.0,
+        "xgboost": 463.77,
+        "lightgbm": 490.17,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-10T01:00:00",
+        "actual": 620.0,
+        "xgboost": 470.3,
+        "lightgbm": 470.06,
+        "persistence": 426.45
+      },
+      {
+        "timestamp": "2026-12-10T02:00:00",
+        "actual": 619.9,
+        "xgboost": 465.7,
+        "lightgbm": 482.97,
+        "persistence": 401.61
+      }
+    ],
+    "pm10_24h": [
+      {
+        "timestamp": "2026-12-06T09:00:00",
+        "actual": 611.23,
+        "xgboost": 393.58,
+        "lightgbm": 401.62,
+        "persistence": 515.38
+      },
+      {
+        "timestamp": "2026-12-06T10:00:00",
+        "actual": 540.58,
+        "xgboost": 383.79,
+        "lightgbm": 387.83,
+        "persistence": 342.84
+      },
+      {
+        "timestamp": "2026-12-06T11:00:00",
+        "actual": 374.68,
+        "xgboost": 367.97,
+        "lightgbm": 380.52,
+        "persistence": 286.3
+      },
+      {
+        "timestamp": "2026-12-06T12:00:00",
+        "actual": 325.44,
+        "xgboost": 352.39,
+        "lightgbm": 363.53,
+        "persistence": 318.32
+      },
+      {
+        "timestamp": "2026-12-06T13:00:00",
+        "actual": 245.37,
+        "xgboost": 347.09,
+        "lightgbm": 361.85,
+        "persistence": 433.28
+      },
+      {
+        "timestamp": "2026-12-06T14:00:00",
+        "actual": 208.07,
+        "xgboost": 331.91,
+        "lightgbm": 337.13,
+        "persistence": 384.48
+      },
+      {
+        "timestamp": "2026-12-06T15:00:00",
+        "actual": 216.53,
+        "xgboost": 340.66,
+        "lightgbm": 369.48,
+        "persistence": 399.86
+      },
+      {
+        "timestamp": "2026-12-06T16:00:00",
+        "actual": 204.46,
+        "xgboost": 336.67,
+        "lightgbm": 363.3,
+        "persistence": 530.19
+      },
+      {
+        "timestamp": "2026-12-06T17:00:00",
+        "actual": 237.31,
+        "xgboost": 370.58,
+        "lightgbm": 384.5,
+        "persistence": 470.29
+      },
+      {
+        "timestamp": "2026-12-06T18:00:00",
+        "actual": 338.73,
+        "xgboost": 405.81,
+        "lightgbm": 411.93,
+        "persistence": 466.01
+      },
+      {
+        "timestamp": "2026-12-06T19:00:00",
+        "actual": 496.12,
+        "xgboost": 421.92,
+        "lightgbm": 449.23,
+        "persistence": 459.7
+      },
+      {
+        "timestamp": "2026-12-06T20:00:00",
+        "actual": 522.21,
+        "xgboost": 419.8,
+        "lightgbm": 484.72,
+        "persistence": 398.49
+      },
+      {
+        "timestamp": "2026-12-06T21:00:00",
+        "actual": 515.9,
+        "xgboost": 420.4,
+        "lightgbm": 441.18,
+        "persistence": 394.74
+      },
+      {
+        "timestamp": "2026-12-06T22:00:00",
+        "actual": 452.21,
+        "xgboost": 419.05,
+        "lightgbm": 444.32,
+        "persistence": 342.6
+      },
+      {
+        "timestamp": "2026-12-06T23:00:00",
+        "actual": 337.37,
+        "xgboost": 405.41,
+        "lightgbm": 447.44,
+        "persistence": 355.12
+      },
+      {
+        "timestamp": "2026-12-07T00:00:00",
+        "actual": 309.45,
+        "xgboost": 362.64,
+        "lightgbm": 353.72,
+        "persistence": 370.59
+      },
+      {
+        "timestamp": "2026-12-07T01:00:00",
+        "actual": 423.18,
+        "xgboost": 372.48,
+        "lightgbm": 375.57,
+        "persistence": 407.39
+      },
+      {
+        "timestamp": "2026-12-07T02:00:00",
+        "actual": 409.66,
+        "xgboost": 364.63,
+        "lightgbm": 332.61,
+        "persistence": 411.99
+      },
+      {
+        "timestamp": "2026-12-07T03:00:00",
+        "actual": 479.2,
+        "xgboost": 359.62,
+        "lightgbm": 336.03,
+        "persistence": 573.84
+      },
+      {
+        "timestamp": "2026-12-07T04:00:00",
+        "actual": 591.58,
+        "xgboost": 352.46,
+        "lightgbm": 332.68,
+        "persistence": 549.88
+      },
+      {
+        "timestamp": "2026-12-07T05:00:00",
+        "actual": 620.0,
+        "xgboost": 374.95,
+        "lightgbm": 372.16,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T06:00:00",
+        "actual": 620.0,
+        "xgboost": 393.33,
+        "lightgbm": 384.79,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T07:00:00",
+        "actual": 570.67,
+        "xgboost": 394.4,
+        "lightgbm": 398.62,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 572.22,
+        "xgboost": 393.14,
+        "lightgbm": 384.14,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 598.62,
+        "xgboost": 399.75,
+        "lightgbm": 398.19,
+        "persistence": 611.23
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 515.81,
+        "xgboost": 387.07,
+        "lightgbm": 383.36,
+        "persistence": 540.58
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 387.01,
+        "xgboost": 361.36,
+        "lightgbm": 338.36,
+        "persistence": 374.68
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 383.29,
+        "xgboost": 352.7,
+        "lightgbm": 330.24,
+        "persistence": 325.44
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 305.65,
+        "xgboost": 288.51,
+        "lightgbm": 274.53,
+        "persistence": 245.37
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 258.0,
+        "xgboost": 286.51,
+        "lightgbm": 270.0,
+        "persistence": 208.07
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 248.12,
+        "xgboost": 275.84,
+        "lightgbm": 273.04,
+        "persistence": 216.53
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 255.01,
+        "xgboost": 299.91,
+        "lightgbm": 304.04,
+        "persistence": 204.46
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 311.75,
+        "xgboost": 313.26,
+        "lightgbm": 325.19,
+        "persistence": 237.31
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 333.77,
+        "xgboost": 384.75,
+        "lightgbm": 412.53,
+        "persistence": 338.73
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 363.72,
+        "xgboost": 396.62,
+        "lightgbm": 429.11,
+        "persistence": 496.12
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 400.67,
+        "xgboost": 396.62,
+        "lightgbm": 441.31,
+        "persistence": 522.21
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 418.08,
+        "xgboost": 396.62,
+        "lightgbm": 419.56,
+        "persistence": 515.9
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 404.35,
+        "xgboost": 414.4,
+        "lightgbm": 474.64,
+        "persistence": 452.21
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 318.96,
+        "xgboost": 406.36,
+        "lightgbm": 439.26,
+        "persistence": 337.37
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 250.27,
+        "xgboost": 349.34,
+        "lightgbm": 336.66,
+        "persistence": 309.45
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 233.42,
+        "xgboost": 327.2,
+        "lightgbm": 328.0,
+        "persistence": 423.18
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 294.04,
+        "xgboost": 330.56,
+        "lightgbm": 336.29,
+        "persistence": 409.66
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 332.16,
+        "xgboost": 332.57,
+        "lightgbm": 332.32,
+        "persistence": 479.2
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 408.13,
+        "xgboost": 337.33,
+        "lightgbm": 322.6,
+        "persistence": 591.58
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 342.4,
+        "xgboost": 337.33,
+        "lightgbm": 332.47,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 432.49,
+        "xgboost": 372.31,
+        "lightgbm": 348.85,
+        "persistence": 620.0
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 500.28,
+        "xgboost": 383.65,
+        "lightgbm": 387.48,
+        "persistence": 570.67
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 504.45,
+        "xgboost": 396.98,
+        "lightgbm": 405.49,
+        "persistence": 572.22
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 599.3,
+        "xgboost": 398.74,
+        "lightgbm": 410.56,
+        "persistence": 598.62
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 578.05,
+        "xgboost": 401.81,
+        "lightgbm": 398.46,
+        "persistence": 515.81
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 558.76,
+        "xgboost": 384.48,
+        "lightgbm": 360.64,
+        "persistence": 387.01
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 595.75,
+        "xgboost": 360.22,
+        "lightgbm": 356.21,
+        "persistence": 383.29
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 548.35,
+        "xgboost": 307.66,
+        "lightgbm": 341.5,
+        "persistence": 305.65
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 620.0,
+        "xgboost": 276.8,
+        "lightgbm": 315.56,
+        "persistence": 258.0
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 604.06,
+        "xgboost": 286.95,
+        "lightgbm": 330.82,
+        "persistence": 248.12
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 567.88,
+        "xgboost": 289.3,
+        "lightgbm": 353.63,
+        "persistence": 255.01
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 619.7,
+        "xgboost": 359.92,
+        "lightgbm": 428.77,
+        "persistence": 311.75
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 723.22,
+        "xgboost": 421.29,
+        "lightgbm": 499.96,
+        "persistence": 333.77
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 692.95,
+        "xgboost": 441.74,
+        "lightgbm": 556.54,
+        "persistence": 363.72
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 641.3,
+        "xgboost": 440.75,
+        "lightgbm": 559.85,
+        "persistence": 400.67
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 620.0,
+        "xgboost": 435.99,
+        "lightgbm": 560.66,
+        "persistence": 418.08
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 620.0,
+        "xgboost": 435.99,
+        "lightgbm": 534.1,
+        "persistence": 404.35
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 620.0,
+        "xgboost": 403.1,
+        "lightgbm": 498.99,
+        "persistence": 318.96
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 620.0,
+        "xgboost": 303.27,
+        "lightgbm": 368.75,
+        "persistence": 250.27
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 426.45,
+        "xgboost": 301.43,
+        "lightgbm": 349.44,
+        "persistence": 233.42
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 401.61,
+        "xgboost": 341.44,
+        "lightgbm": 383.04,
+        "persistence": 294.04
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 548.51,
+        "xgboost": 352.85,
+        "lightgbm": 384.55,
+        "persistence": 332.16
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 620.0,
+        "xgboost": 359.82,
+        "lightgbm": 388.72,
+        "persistence": 408.13
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 601.61,
+        "xgboost": 370.79,
+        "lightgbm": 382.23,
+        "persistence": 342.4
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 620.0,
+        "xgboost": 385.66,
+        "lightgbm": 403.41,
+        "persistence": 432.49
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 620.0,
+        "xgboost": 390.1,
+        "lightgbm": 412.85,
+        "persistence": 500.28
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 619.9,
+        "xgboost": 394.76,
+        "lightgbm": 414.7,
+        "persistence": 504.45
+      }
+    ],
+    "no2_1h": [
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 94.78,
+        "xgboost": 84.43,
+        "lightgbm": 83.22,
+        "persistence": 77.11
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 86.85,
+        "xgboost": 89.28,
+        "lightgbm": 95.06,
+        "persistence": 94.78
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 76.15,
+        "xgboost": 78.75,
+        "lightgbm": 76.97,
+        "persistence": 86.85
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 55.88,
+        "xgboost": 69.64,
+        "lightgbm": 68.54,
+        "persistence": 76.15
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 44.91,
+        "xgboost": 55.72,
+        "lightgbm": 54.99,
+        "persistence": 55.88
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 50.28,
+        "xgboost": 48.85,
+        "lightgbm": 46.27,
+        "persistence": 44.91
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 53.11,
+        "xgboost": 51.36,
+        "lightgbm": 50.37,
+        "persistence": 50.28
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 52.36,
+        "xgboost": 60.61,
+        "lightgbm": 60.25,
+        "persistence": 53.11
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 60.78,
+        "xgboost": 63.29,
+        "lightgbm": 61.21,
+        "persistence": 52.36
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 81.65,
+        "xgboost": 71.07,
+        "lightgbm": 72.4,
+        "persistence": 60.78
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 115.51,
+        "xgboost": 88.69,
+        "lightgbm": 86.22,
+        "persistence": 81.65
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 117.06,
+        "xgboost": 114.81,
+        "lightgbm": 113.44,
+        "persistence": 115.51
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 128.8,
+        "xgboost": 108.94,
+        "lightgbm": 109.96,
+        "persistence": 117.06
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 118.52,
+        "xgboost": 117.7,
+        "lightgbm": 115.6,
+        "persistence": 128.8
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 100.68,
+        "xgboost": 98.27,
+        "lightgbm": 98.15,
+        "persistence": 118.52
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 82.04,
+        "xgboost": 70.95,
+        "lightgbm": 70.24,
+        "persistence": 100.68
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 85.64,
+        "xgboost": 76.83,
+        "lightgbm": 76.92,
+        "persistence": 82.04
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 84.29,
+        "xgboost": 79.85,
+        "lightgbm": 79.58,
+        "persistence": 85.64
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 93.92,
+        "xgboost": 81.05,
+        "lightgbm": 81.38,
+        "persistence": 84.29
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 89.09,
+        "xgboost": 90.4,
+        "lightgbm": 89.26,
+        "persistence": 93.92
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 80.51,
+        "xgboost": 90.44,
+        "lightgbm": 90.67,
+        "persistence": 89.09
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 77.23,
+        "xgboost": 88.47,
+        "lightgbm": 90.46,
+        "persistence": 80.51
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 89.51,
+        "xgboost": 89.93,
+        "lightgbm": 90.39,
+        "persistence": 77.23
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 112.49,
+        "xgboost": 94.33,
+        "lightgbm": 97.97,
+        "persistence": 89.51
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 119.11,
+        "xgboost": 110.71,
+        "lightgbm": 112.4,
+        "persistence": 112.49
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 99.73,
+        "xgboost": 109.46,
+        "lightgbm": 109.53,
+        "persistence": 119.11
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 70.64,
+        "xgboost": 90.39,
+        "lightgbm": 86.69,
+        "persistence": 99.73
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 53.12,
+        "xgboost": 64.53,
+        "lightgbm": 63.9,
+        "persistence": 70.64
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 53.58,
+        "xgboost": 50.89,
+        "lightgbm": 50.77,
+        "persistence": 53.12
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 50.93,
+        "xgboost": 55.3,
+        "lightgbm": 56.76,
+        "persistence": 53.58
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 52.53,
+        "xgboost": 55.92,
+        "lightgbm": 57.04,
+        "persistence": 50.93
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 78.76,
+        "xgboost": 64.65,
+        "lightgbm": 63.61,
+        "persistence": 52.53
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 82.18,
+        "xgboost": 88.13,
+        "lightgbm": 89.38,
+        "persistence": 78.76
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 94.76,
+        "xgboost": 94.33,
+        "lightgbm": 93.72,
+        "persistence": 82.18
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 112.63,
+        "xgboost": 101.06,
+        "lightgbm": 106.3,
+        "persistence": 94.76
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 140.08,
+        "xgboost": 116.43,
+        "lightgbm": 116.67,
+        "persistence": 112.63
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 143.69,
+        "xgboost": 131.76,
+        "lightgbm": 135.94,
+        "persistence": 140.08
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 128.02,
+        "xgboost": 132.21,
+        "lightgbm": 135.86,
+        "persistence": 143.69
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 116.61,
+        "xgboost": 108.02,
+        "lightgbm": 108.83,
+        "persistence": 128.02
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 76.73,
+        "xgboost": 76.48,
+        "lightgbm": 79.64,
+        "persistence": 116.61
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 99.53,
+        "xgboost": 72.03,
+        "lightgbm": 76.52,
+        "persistence": 76.73
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 101.69,
+        "xgboost": 91.79,
+        "lightgbm": 91.7,
+        "persistence": 99.53
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 90.85,
+        "xgboost": 96.12,
+        "lightgbm": 93.63,
+        "persistence": 101.69
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 85.41,
+        "xgboost": 89.56,
+        "lightgbm": 91.22,
+        "persistence": 90.85
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 67.31,
+        "xgboost": 87.17,
+        "lightgbm": 88.01,
+        "persistence": 85.41
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 70.96,
+        "xgboost": 78.24,
+        "lightgbm": 76.94,
+        "persistence": 67.31
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 81.3,
+        "xgboost": 81.33,
+        "lightgbm": 83.75,
+        "persistence": 70.96
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 85.38,
+        "xgboost": 91.32,
+        "lightgbm": 89.31,
+        "persistence": 81.3
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 76.45,
+        "xgboost": 87.77,
+        "lightgbm": 89.88,
+        "persistence": 85.38
+      },
+      {
+        "timestamp": "2026-12-09T09:00:00",
+        "actual": 69.22,
+        "xgboost": 78.82,
+        "lightgbm": 75.48,
+        "persistence": 76.45
+      },
+      {
+        "timestamp": "2026-12-09T10:00:00",
+        "actual": 70.0,
+        "xgboost": 67.78,
+        "lightgbm": 67.09,
+        "persistence": 69.22
+      },
+      {
+        "timestamp": "2026-12-09T11:00:00",
+        "actual": 68.74,
+        "xgboost": 63.51,
+        "lightgbm": 62.01,
+        "persistence": 70.0
+      },
+      {
+        "timestamp": "2026-12-09T12:00:00",
+        "actual": 47.86,
+        "xgboost": 61.78,
+        "lightgbm": 61.96,
+        "persistence": 68.74
+      },
+      {
+        "timestamp": "2026-12-09T13:00:00",
+        "actual": 59.59,
+        "xgboost": 49.46,
+        "lightgbm": 49.1,
+        "persistence": 47.86
+      },
+      {
+        "timestamp": "2026-12-09T14:00:00",
+        "actual": 60.03,
+        "xgboost": 61.07,
+        "lightgbm": 62.87,
+        "persistence": 59.59
+      },
+      {
+        "timestamp": "2026-12-09T15:00:00",
+        "actual": 60.97,
+        "xgboost": 70.31,
+        "lightgbm": 68.77,
+        "persistence": 60.03
+      },
+      {
+        "timestamp": "2026-12-09T16:00:00",
+        "actual": 93.77,
+        "xgboost": 75.54,
+        "lightgbm": 72.75,
+        "persistence": 60.97
+      },
+      {
+        "timestamp": "2026-12-09T17:00:00",
+        "actual": 111.54,
+        "xgboost": 104.75,
+        "lightgbm": 106.93,
+        "persistence": 93.77
+      },
+      {
+        "timestamp": "2026-12-09T18:00:00",
+        "actual": 104.68,
+        "xgboost": 121.87,
+        "lightgbm": 115.59,
+        "persistence": 111.54
+      },
+      {
+        "timestamp": "2026-12-09T19:00:00",
+        "actual": 87.16,
+        "xgboost": 113.14,
+        "lightgbm": 113.91,
+        "persistence": 104.68
+      },
+      {
+        "timestamp": "2026-12-09T20:00:00",
+        "actual": 76.4,
+        "xgboost": 93.51,
+        "lightgbm": 89.14,
+        "persistence": 87.16
+      },
+      {
+        "timestamp": "2026-12-09T21:00:00",
+        "actual": 61.85,
+        "xgboost": 78.21,
+        "lightgbm": 76.64,
+        "persistence": 76.4
+      },
+      {
+        "timestamp": "2026-12-09T22:00:00",
+        "actual": 57.47,
+        "xgboost": 60.81,
+        "lightgbm": 57.98,
+        "persistence": 61.85
+      },
+      {
+        "timestamp": "2026-12-09T23:00:00",
+        "actual": 46.93,
+        "xgboost": 42.83,
+        "lightgbm": 48.21,
+        "persistence": 57.47
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00",
+        "actual": 45.98,
+        "xgboost": 49.84,
+        "lightgbm": 49.83,
+        "persistence": 46.93
+      },
+      {
+        "timestamp": "2026-12-10T01:00:00",
+        "actual": 47.95,
+        "xgboost": 47.49,
+        "lightgbm": 50.37,
+        "persistence": 45.98
+      },
+      {
+        "timestamp": "2026-12-10T02:00:00",
+        "actual": 51.52,
+        "xgboost": 49.43,
+        "lightgbm": 49.49,
+        "persistence": 47.95
+      },
+      {
+        "timestamp": "2026-12-10T03:00:00",
+        "actual": 53.1,
+        "xgboost": 52.14,
+        "lightgbm": 53.0,
+        "persistence": 51.52
+      },
+      {
+        "timestamp": "2026-12-10T04:00:00",
+        "actual": 51.71,
+        "xgboost": 57.11,
+        "lightgbm": 57.62,
+        "persistence": 53.1
+      },
+      {
+        "timestamp": "2026-12-10T05:00:00",
+        "actual": 54.91,
+        "xgboost": 61.72,
+        "lightgbm": 62.32,
+        "persistence": 51.71
+      },
+      {
+        "timestamp": "2026-12-10T06:00:00",
+        "actual": 62.2,
+        "xgboost": 69.36,
+        "lightgbm": 64.32,
+        "persistence": 54.91
+      },
+      {
+        "timestamp": "2026-12-10T07:00:00",
+        "actual": 66.06,
+        "xgboost": 69.72,
+        "lightgbm": 69.62,
+        "persistence": 62.2
+      }
+    ],
+    "no2_6h": [
+      {
+        "timestamp": "2026-12-07T03:00:00",
+        "actual": 94.78,
+        "xgboost": 93.38,
+        "lightgbm": 98.94,
+        "persistence": 79.13
+      },
+      {
+        "timestamp": "2026-12-07T04:00:00",
+        "actual": 86.85,
+        "xgboost": 90.39,
+        "lightgbm": 91.08,
+        "persistence": 76.87
+      },
+      {
+        "timestamp": "2026-12-07T05:00:00",
+        "actual": 76.15,
+        "xgboost": 86.09,
+        "lightgbm": 89.51,
+        "persistence": 90.13
+      },
+      {
+        "timestamp": "2026-12-07T06:00:00",
+        "actual": 55.88,
+        "xgboost": 76.36,
+        "lightgbm": 76.99,
+        "persistence": 78.58
+      },
+      {
+        "timestamp": "2026-12-07T07:00:00",
+        "actual": 44.91,
+        "xgboost": 73.7,
+        "lightgbm": 69.73,
+        "persistence": 90.55
+      },
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 50.28,
+        "xgboost": 68.98,
+        "lightgbm": 65.86,
+        "persistence": 77.11
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 53.11,
+        "xgboost": 71.3,
+        "lightgbm": 63.0,
+        "persistence": 94.78
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 52.36,
+        "xgboost": 77.26,
+        "lightgbm": 74.58,
+        "persistence": 86.85
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 60.78,
+        "xgboost": 88.97,
+        "lightgbm": 83.77,
+        "persistence": 76.15
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 81.65,
+        "xgboost": 88.57,
+        "lightgbm": 87.43,
+        "persistence": 55.88
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 115.51,
+        "xgboost": 94.57,
+        "lightgbm": 91.27,
+        "persistence": 44.91
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 117.06,
+        "xgboost": 91.99,
+        "lightgbm": 96.53,
+        "persistence": 50.28
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 128.8,
+        "xgboost": 91.82,
+        "lightgbm": 87.2,
+        "persistence": 53.11
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 118.52,
+        "xgboost": 84.78,
+        "lightgbm": 80.61,
+        "persistence": 52.36
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 100.68,
+        "xgboost": 78.3,
+        "lightgbm": 80.41,
+        "persistence": 60.78
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 82.04,
+        "xgboost": 63.43,
+        "lightgbm": 62.46,
+        "persistence": 81.65
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 85.64,
+        "xgboost": 59.7,
+        "lightgbm": 61.16,
+        "persistence": 115.51
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 84.29,
+        "xgboost": 61.8,
+        "lightgbm": 56.31,
+        "persistence": 117.06
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 93.92,
+        "xgboost": 65.97,
+        "lightgbm": 62.0,
+        "persistence": 128.8
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 89.09,
+        "xgboost": 64.33,
+        "lightgbm": 60.76,
+        "persistence": 118.52
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 80.51,
+        "xgboost": 67.77,
+        "lightgbm": 62.35,
+        "persistence": 100.68
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 77.23,
+        "xgboost": 84.34,
+        "lightgbm": 74.94,
+        "persistence": 82.04
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 89.51,
+        "xgboost": 91.99,
+        "lightgbm": 83.59,
+        "persistence": 85.64
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 112.49,
+        "xgboost": 100.2,
+        "lightgbm": 94.91,
+        "persistence": 84.29
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 119.11,
+        "xgboost": 99.24,
+        "lightgbm": 95.13,
+        "persistence": 93.92
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 99.73,
+        "xgboost": 97.76,
+        "lightgbm": 96.15,
+        "persistence": 89.09
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 70.64,
+        "xgboost": 90.76,
+        "lightgbm": 83.19,
+        "persistence": 80.51
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 53.12,
+        "xgboost": 79.54,
+        "lightgbm": 67.78,
+        "persistence": 77.23
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 53.58,
+        "xgboost": 61.53,
+        "lightgbm": 60.35,
+        "persistence": 89.51
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 50.93,
+        "xgboost": 69.44,
+        "lightgbm": 62.04,
+        "persistence": 112.49
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 52.53,
+        "xgboost": 71.52,
+        "lightgbm": 67.95,
+        "persistence": 119.11
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 78.76,
+        "xgboost": 76.79,
+        "lightgbm": 70.46,
+        "persistence": 99.73
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 82.18,
+        "xgboost": 78.98,
+        "lightgbm": 73.47,
+        "persistence": 70.64
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 94.76,
+        "xgboost": 86.27,
+        "lightgbm": 89.55,
+        "persistence": 53.12
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 112.63,
+        "xgboost": 101.4,
+        "lightgbm": 104.53,
+        "persistence": 53.58
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 140.08,
+        "xgboost": 99.4,
+        "lightgbm": 103.16,
+        "persistence": 50.93
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 143.69,
+        "xgboost": 97.85,
+        "lightgbm": 97.98,
+        "persistence": 52.53
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 128.02,
+        "xgboost": 101.71,
+        "lightgbm": 98.08,
+        "persistence": 78.76
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 116.61,
+        "xgboost": 79.99,
+        "lightgbm": 82.64,
+        "persistence": 82.18
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 76.73,
+        "xgboost": 67.57,
+        "lightgbm": 67.68,
+        "persistence": 94.76
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 99.53,
+        "xgboost": 70.75,
+        "lightgbm": 64.47,
+        "persistence": 112.63
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 101.69,
+        "xgboost": 64.43,
+        "lightgbm": 63.42,
+        "persistence": 140.08
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 90.85,
+        "xgboost": 66.82,
+        "lightgbm": 63.35,
+        "persistence": 143.69
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 85.41,
+        "xgboost": 67.36,
+        "lightgbm": 67.5,
+        "persistence": 128.02
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 67.31,
+        "xgboost": 71.14,
+        "lightgbm": 70.43,
+        "persistence": 116.61
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 70.96,
+        "xgboost": 82.63,
+        "lightgbm": 79.4,
+        "persistence": 76.73
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 81.3,
+        "xgboost": 95.04,
+        "lightgbm": 86.53,
+        "persistence": 99.53
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 85.38,
+        "xgboost": 104.1,
+        "lightgbm": 103.06,
+        "persistence": 101.69
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 76.45,
+        "xgboost": 105.22,
+        "lightgbm": 100.34,
+        "persistence": 90.85
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 69.22,
+        "xgboost": 97.79,
+        "lightgbm": 92.9,
+        "persistence": 85.41
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 70.0,
+        "xgboost": 87.46,
+        "lightgbm": 79.92,
+        "persistence": 67.31
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 68.74,
+        "xgboost": 75.38,
+        "lightgbm": 65.18,
+        "persistence": 70.96
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 47.86,
+        "xgboost": 63.55,
+        "lightgbm": 61.54,
+        "persistence": 81.3
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 59.59,
+        "xgboost": 66.14,
+        "lightgbm": 66.97,
+        "persistence": 85.38
+      },
+      {
+        "timestamp": "2026-12-09T09:00:00",
+        "actual": 60.03,
+        "xgboost": 67.0,
+        "lightgbm": 64.98,
+        "persistence": 76.45
+      },
+      {
+        "timestamp": "2026-12-09T10:00:00",
+        "actual": 60.97,
+        "xgboost": 69.42,
+        "lightgbm": 69.59,
+        "persistence": 69.22
+      },
+      {
+        "timestamp": "2026-12-09T11:00:00",
+        "actual": 93.77,
+        "xgboost": 78.68,
+        "lightgbm": 78.87,
+        "persistence": 70.0
+      },
+      {
+        "timestamp": "2026-12-09T12:00:00",
+        "actual": 111.54,
+        "xgboost": 91.4,
+        "lightgbm": 91.73,
+        "persistence": 68.74
+      },
+      {
+        "timestamp": "2026-12-09T13:00:00",
+        "actual": 104.68,
+        "xgboost": 99.3,
+        "lightgbm": 92.05,
+        "persistence": 47.86
+      },
+      {
+        "timestamp": "2026-12-09T14:00:00",
+        "actual": 87.16,
+        "xgboost": 100.51,
+        "lightgbm": 101.03,
+        "persistence": 59.59
+      },
+      {
+        "timestamp": "2026-12-09T15:00:00",
+        "actual": 76.4,
+        "xgboost": 101.25,
+        "lightgbm": 96.65,
+        "persistence": 60.03
+      },
+      {
+        "timestamp": "2026-12-09T16:00:00",
+        "actual": 61.85,
+        "xgboost": 88.85,
+        "lightgbm": 89.7,
+        "persistence": 60.97
+      },
+      {
+        "timestamp": "2026-12-09T17:00:00",
+        "actual": 57.47,
+        "xgboost": 86.37,
+        "lightgbm": 83.7,
+        "persistence": 93.77
+      },
+      {
+        "timestamp": "2026-12-09T18:00:00",
+        "actual": 46.93,
+        "xgboost": 72.16,
+        "lightgbm": 69.79,
+        "persistence": 111.54
+      },
+      {
+        "timestamp": "2026-12-09T19:00:00",
+        "actual": 45.98,
+        "xgboost": 65.17,
+        "lightgbm": 61.54,
+        "persistence": 104.68
+      },
+      {
+        "timestamp": "2026-12-09T20:00:00",
+        "actual": 47.95,
+        "xgboost": 64.24,
+        "lightgbm": 57.43,
+        "persistence": 87.16
+      },
+      {
+        "timestamp": "2026-12-09T21:00:00",
+        "actual": 51.52,
+        "xgboost": 63.1,
+        "lightgbm": 57.23,
+        "persistence": 76.4
+      },
+      {
+        "timestamp": "2026-12-09T22:00:00",
+        "actual": 53.1,
+        "xgboost": 66.0,
+        "lightgbm": 60.01,
+        "persistence": 61.85
+      },
+      {
+        "timestamp": "2026-12-09T23:00:00",
+        "actual": 51.71,
+        "xgboost": 71.4,
+        "lightgbm": 67.62,
+        "persistence": 57.47
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00",
+        "actual": 54.91,
+        "xgboost": 70.19,
+        "lightgbm": 74.28,
+        "persistence": 46.93
+      },
+      {
+        "timestamp": "2026-12-10T01:00:00",
+        "actual": 62.2,
+        "xgboost": 77.89,
+        "lightgbm": 79.29,
+        "persistence": 45.98
+      },
+      {
+        "timestamp": "2026-12-10T02:00:00",
+        "actual": 66.06,
+        "xgboost": 89.39,
+        "lightgbm": 87.95,
+        "persistence": 47.95
+      }
+    ],
+    "no2_24h": [
+      {
+        "timestamp": "2026-12-06T09:00:00",
+        "actual": 94.78,
+        "xgboost": 92.66,
+        "lightgbm": 97.12,
+        "persistence": 82.59
+      },
+      {
+        "timestamp": "2026-12-06T10:00:00",
+        "actual": 86.85,
+        "xgboost": 91.09,
+        "lightgbm": 93.18,
+        "persistence": 75.97
+      },
+      {
+        "timestamp": "2026-12-06T11:00:00",
+        "actual": 76.15,
+        "xgboost": 79.34,
+        "lightgbm": 84.39,
+        "persistence": 55.35
+      },
+      {
+        "timestamp": "2026-12-06T12:00:00",
+        "actual": 55.88,
+        "xgboost": 69.2,
+        "lightgbm": 73.79,
+        "persistence": 51.05
+      },
+      {
+        "timestamp": "2026-12-06T13:00:00",
+        "actual": 44.91,
+        "xgboost": 63.98,
+        "lightgbm": 70.45,
+        "persistence": 49.84
+      },
+      {
+        "timestamp": "2026-12-06T14:00:00",
+        "actual": 50.28,
+        "xgboost": 67.84,
+        "lightgbm": 76.24,
+        "persistence": 50.82
+      },
+      {
+        "timestamp": "2026-12-06T15:00:00",
+        "actual": 53.11,
+        "xgboost": 68.4,
+        "lightgbm": 72.6,
+        "persistence": 46.49
+      },
+      {
+        "timestamp": "2026-12-06T16:00:00",
+        "actual": 52.36,
+        "xgboost": 75.3,
+        "lightgbm": 80.4,
+        "persistence": 54.3
+      },
+      {
+        "timestamp": "2026-12-06T17:00:00",
+        "actual": 60.78,
+        "xgboost": 82.07,
+        "lightgbm": 84.98,
+        "persistence": 64.23
+      },
+      {
+        "timestamp": "2026-12-06T18:00:00",
+        "actual": 81.65,
+        "xgboost": 98.51,
+        "lightgbm": 95.38,
+        "persistence": 80.32
+      },
+      {
+        "timestamp": "2026-12-06T19:00:00",
+        "actual": 115.51,
+        "xgboost": 108.01,
+        "lightgbm": 106.9,
+        "persistence": 83.28
+      },
+      {
+        "timestamp": "2026-12-06T20:00:00",
+        "actual": 117.06,
+        "xgboost": 103.82,
+        "lightgbm": 105.26,
+        "persistence": 75.21
+      },
+      {
+        "timestamp": "2026-12-06T21:00:00",
+        "actual": 128.8,
+        "xgboost": 105.69,
+        "lightgbm": 104.76,
+        "persistence": 62.15
+      },
+      {
+        "timestamp": "2026-12-06T22:00:00",
+        "actual": 118.52,
+        "xgboost": 94.08,
+        "lightgbm": 97.3,
+        "persistence": 53.81
+      },
+      {
+        "timestamp": "2026-12-06T23:00:00",
+        "actual": 100.68,
+        "xgboost": 83.8,
+        "lightgbm": 83.65,
+        "persistence": 61.84
+      },
+      {
+        "timestamp": "2026-12-07T00:00:00",
+        "actual": 82.04,
+        "xgboost": 66.84,
+        "lightgbm": 65.46,
+        "persistence": 65.92
+      },
+      {
+        "timestamp": "2026-12-07T01:00:00",
+        "actual": 85.64,
+        "xgboost": 70.63,
+        "lightgbm": 68.65,
+        "persistence": 79.47
+      },
+      {
+        "timestamp": "2026-12-07T02:00:00",
+        "actual": 84.29,
+        "xgboost": 69.31,
+        "lightgbm": 72.48,
+        "persistence": 72.58
+      },
+      {
+        "timestamp": "2026-12-07T03:00:00",
+        "actual": 93.92,
+        "xgboost": 72.6,
+        "lightgbm": 72.94,
+        "persistence": 79.13
+      },
+      {
+        "timestamp": "2026-12-07T04:00:00",
+        "actual": 89.09,
+        "xgboost": 77.61,
+        "lightgbm": 76.52,
+        "persistence": 76.87
+      },
+      {
+        "timestamp": "2026-12-07T05:00:00",
+        "actual": 80.51,
+        "xgboost": 78.42,
+        "lightgbm": 76.4,
+        "persistence": 90.13
+      },
+      {
+        "timestamp": "2026-12-07T06:00:00",
+        "actual": 77.23,
+        "xgboost": 83.13,
+        "lightgbm": 80.05,
+        "persistence": 78.58
+      },
+      {
+        "timestamp": "2026-12-07T07:00:00",
+        "actual": 89.51,
+        "xgboost": 84.85,
+        "lightgbm": 81.64,
+        "persistence": 90.55
+      },
+      {
+        "timestamp": "2026-12-07T08:00:00",
+        "actual": 112.49,
+        "xgboost": 85.3,
+        "lightgbm": 88.58,
+        "persistence": 77.11
+      },
+      {
+        "timestamp": "2026-12-07T09:00:00",
+        "actual": 119.11,
+        "xgboost": 84.1,
+        "lightgbm": 88.14,
+        "persistence": 94.78
+      },
+      {
+        "timestamp": "2026-12-07T10:00:00",
+        "actual": 99.73,
+        "xgboost": 82.35,
+        "lightgbm": 91.35,
+        "persistence": 86.85
+      },
+      {
+        "timestamp": "2026-12-07T11:00:00",
+        "actual": 70.64,
+        "xgboost": 77.27,
+        "lightgbm": 75.8,
+        "persistence": 76.15
+      },
+      {
+        "timestamp": "2026-12-07T12:00:00",
+        "actual": 53.12,
+        "xgboost": 67.38,
+        "lightgbm": 69.27,
+        "persistence": 55.88
+      },
+      {
+        "timestamp": "2026-12-07T13:00:00",
+        "actual": 53.58,
+        "xgboost": 60.15,
+        "lightgbm": 68.65,
+        "persistence": 44.91
+      },
+      {
+        "timestamp": "2026-12-07T14:00:00",
+        "actual": 50.93,
+        "xgboost": 66.3,
+        "lightgbm": 69.65,
+        "persistence": 50.28
+      },
+      {
+        "timestamp": "2026-12-07T15:00:00",
+        "actual": 52.53,
+        "xgboost": 69.29,
+        "lightgbm": 79.0,
+        "persistence": 53.11
+      },
+      {
+        "timestamp": "2026-12-07T16:00:00",
+        "actual": 78.76,
+        "xgboost": 73.75,
+        "lightgbm": 81.25,
+        "persistence": 52.36
+      },
+      {
+        "timestamp": "2026-12-07T17:00:00",
+        "actual": 82.18,
+        "xgboost": 82.72,
+        "lightgbm": 87.06,
+        "persistence": 60.78
+      },
+      {
+        "timestamp": "2026-12-07T18:00:00",
+        "actual": 94.76,
+        "xgboost": 91.41,
+        "lightgbm": 91.64,
+        "persistence": 81.65
+      },
+      {
+        "timestamp": "2026-12-07T19:00:00",
+        "actual": 112.63,
+        "xgboost": 104.01,
+        "lightgbm": 102.56,
+        "persistence": 115.51
+      },
+      {
+        "timestamp": "2026-12-07T20:00:00",
+        "actual": 140.08,
+        "xgboost": 104.36,
+        "lightgbm": 98.77,
+        "persistence": 117.06
+      },
+      {
+        "timestamp": "2026-12-07T21:00:00",
+        "actual": 143.69,
+        "xgboost": 110.51,
+        "lightgbm": 108.99,
+        "persistence": 128.8
+      },
+      {
+        "timestamp": "2026-12-07T22:00:00",
+        "actual": 128.02,
+        "xgboost": 101.01,
+        "lightgbm": 100.3,
+        "persistence": 118.52
+      },
+      {
+        "timestamp": "2026-12-07T23:00:00",
+        "actual": 116.61,
+        "xgboost": 92.15,
+        "lightgbm": 93.19,
+        "persistence": 100.68
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00",
+        "actual": 76.73,
+        "xgboost": 64.79,
+        "lightgbm": 65.6,
+        "persistence": 82.04
+      },
+      {
+        "timestamp": "2026-12-08T01:00:00",
+        "actual": 99.53,
+        "xgboost": 65.49,
+        "lightgbm": 66.5,
+        "persistence": 85.64
+      },
+      {
+        "timestamp": "2026-12-08T02:00:00",
+        "actual": 101.69,
+        "xgboost": 66.11,
+        "lightgbm": 64.73,
+        "persistence": 84.29
+      },
+      {
+        "timestamp": "2026-12-08T03:00:00",
+        "actual": 90.85,
+        "xgboost": 66.94,
+        "lightgbm": 70.67,
+        "persistence": 93.92
+      },
+      {
+        "timestamp": "2026-12-08T04:00:00",
+        "actual": 85.41,
+        "xgboost": 67.85,
+        "lightgbm": 70.79,
+        "persistence": 89.09
+      },
+      {
+        "timestamp": "2026-12-08T05:00:00",
+        "actual": 67.31,
+        "xgboost": 71.95,
+        "lightgbm": 76.0,
+        "persistence": 80.51
+      },
+      {
+        "timestamp": "2026-12-08T06:00:00",
+        "actual": 70.96,
+        "xgboost": 72.26,
+        "lightgbm": 77.15,
+        "persistence": 77.23
+      },
+      {
+        "timestamp": "2026-12-08T07:00:00",
+        "actual": 81.3,
+        "xgboost": 90.34,
+        "lightgbm": 93.77,
+        "persistence": 89.51
+      },
+      {
+        "timestamp": "2026-12-08T08:00:00",
+        "actual": 85.38,
+        "xgboost": 97.32,
+        "lightgbm": 101.63,
+        "persistence": 112.49
+      },
+      {
+        "timestamp": "2026-12-08T09:00:00",
+        "actual": 76.45,
+        "xgboost": 100.41,
+        "lightgbm": 98.6,
+        "persistence": 119.11
+      },
+      {
+        "timestamp": "2026-12-08T10:00:00",
+        "actual": 69.22,
+        "xgboost": 96.51,
+        "lightgbm": 94.87,
+        "persistence": 99.73
+      },
+      {
+        "timestamp": "2026-12-08T11:00:00",
+        "actual": 70.0,
+        "xgboost": 83.11,
+        "lightgbm": 77.75,
+        "persistence": 70.64
+      },
+      {
+        "timestamp": "2026-12-08T12:00:00",
+        "actual": 68.74,
+        "xgboost": 72.59,
+        "lightgbm": 63.96,
+        "persistence": 53.12
+      },
+      {
+        "timestamp": "2026-12-08T13:00:00",
+        "actual": 47.86,
+        "xgboost": 64.7,
+        "lightgbm": 59.57,
+        "persistence": 53.58
+      },
+      {
+        "timestamp": "2026-12-08T14:00:00",
+        "actual": 59.59,
+        "xgboost": 59.54,
+        "lightgbm": 60.82,
+        "persistence": 50.93
+      },
+      {
+        "timestamp": "2026-12-08T15:00:00",
+        "actual": 60.03,
+        "xgboost": 67.89,
+        "lightgbm": 67.87,
+        "persistence": 52.53
+      },
+      {
+        "timestamp": "2026-12-08T16:00:00",
+        "actual": 60.97,
+        "xgboost": 70.81,
+        "lightgbm": 70.22,
+        "persistence": 78.76
+      },
+      {
+        "timestamp": "2026-12-08T17:00:00",
+        "actual": 93.77,
+        "xgboost": 79.76,
+        "lightgbm": 84.84,
+        "persistence": 82.18
+      },
+      {
+        "timestamp": "2026-12-08T18:00:00",
+        "actual": 111.54,
+        "xgboost": 94.83,
+        "lightgbm": 96.47,
+        "persistence": 94.76
+      },
+      {
+        "timestamp": "2026-12-08T19:00:00",
+        "actual": 104.68,
+        "xgboost": 113.28,
+        "lightgbm": 111.46,
+        "persistence": 112.63
+      },
+      {
+        "timestamp": "2026-12-08T20:00:00",
+        "actual": 87.16,
+        "xgboost": 121.09,
+        "lightgbm": 107.71,
+        "persistence": 140.08
+      },
+      {
+        "timestamp": "2026-12-08T21:00:00",
+        "actual": 76.4,
+        "xgboost": 117.69,
+        "lightgbm": 115.41,
+        "persistence": 143.69
+      },
+      {
+        "timestamp": "2026-12-08T22:00:00",
+        "actual": 61.85,
+        "xgboost": 114.07,
+        "lightgbm": 109.48,
+        "persistence": 128.02
+      },
+      {
+        "timestamp": "2026-12-08T23:00:00",
+        "actual": 57.47,
+        "xgboost": 85.06,
+        "lightgbm": 88.85,
+        "persistence": 116.61
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00",
+        "actual": 46.93,
+        "xgboost": 59.46,
+        "lightgbm": 64.48,
+        "persistence": 76.73
+      },
+      {
+        "timestamp": "2026-12-09T01:00:00",
+        "actual": 45.98,
+        "xgboost": 65.14,
+        "lightgbm": 72.89,
+        "persistence": 99.53
+      },
+      {
+        "timestamp": "2026-12-09T02:00:00",
+        "actual": 47.95,
+        "xgboost": 66.6,
+        "lightgbm": 73.12,
+        "persistence": 101.69
+      },
+      {
+        "timestamp": "2026-12-09T03:00:00",
+        "actual": 51.52,
+        "xgboost": 70.7,
+        "lightgbm": 72.36,
+        "persistence": 90.85
+      },
+      {
+        "timestamp": "2026-12-09T04:00:00",
+        "actual": 53.1,
+        "xgboost": 72.67,
+        "lightgbm": 71.45,
+        "persistence": 85.41
+      },
+      {
+        "timestamp": "2026-12-09T05:00:00",
+        "actual": 51.71,
+        "xgboost": 71.2,
+        "lightgbm": 74.18,
+        "persistence": 67.31
+      },
+      {
+        "timestamp": "2026-12-09T06:00:00",
+        "actual": 54.91,
+        "xgboost": 72.87,
+        "lightgbm": 76.49,
+        "persistence": 70.96
+      },
+      {
+        "timestamp": "2026-12-09T07:00:00",
+        "actual": 62.2,
+        "xgboost": 84.78,
+        "lightgbm": 82.92,
+        "persistence": 81.3
+      },
+      {
+        "timestamp": "2026-12-09T08:00:00",
+        "actual": 66.06,
+        "xgboost": 93.94,
+        "lightgbm": 94.12,
+        "persistence": 85.38
+      }
+    ]
+  },
+  "disclaimer": "All metrics are evaluated on chronological held-out synthetic test observations and do not demonstrate real-world forecasting accuracy."
+}
